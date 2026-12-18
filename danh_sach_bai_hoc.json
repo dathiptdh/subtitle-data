@@ -68,31 +68,6 @@
     ]
   },
   {
-    "seriesId": "series_3b8c28",
-    "title": "string",
-    "author": "Học Tiếng Trung",
-    "level": "Sơ cấp",
-    "views": "1",
-    "thumbnailUrl": "",
-    "description": "Video tự động tạo.",
-    "parts": [
-      {
-        "id": 13929397,
-        "title": "Phần 1",
-        "duration": "02:00",
-        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_43b7c19e_part1.mp4",
-        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/sub_43b7c19e_part1.json"
-      },
-      {
-        "id": 2385387,
-        "title": "Phần 2",
-        "duration": "00:30",
-        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_43b7c19e_part2.mp4",
-        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/sub_43b7c19e_part2.json"
-      }
-    ]
-  },
-  {
     "seriesId": "bai1",
     "title": "Bài 1: Chào hỏi cơ bản",
     "author": "Học Tiếng Trung",
