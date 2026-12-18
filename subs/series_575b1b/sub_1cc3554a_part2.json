@@ -1,0 +1,96 @@
+[
+  {
+    "start": 7.3,
+    "end": 8.38,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "二",
+        "pinyin": "èr",
+        "start": 7.3,
+        "end": 7.84
+      },
+      {
+        "word": "龍",
+        "pinyin": "lóng",
+        "start": 7.84,
+        "end": 8.38
+      }
+    ]
+  },
+  {
+    "start": 8.38,
+    "end": 9.12,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "歐",
+        "pinyin": "ōu",
+        "start": 8.38,
+        "end": 8.7
+      },
+      {
+        "word": "美",
+        "pinyin": "měi",
+        "start": 8.7,
+        "end": 8.84
+      },
+      {
+        "word": "吐",
+        "pinyin": "tǔ",
+        "start": 8.84,
+        "end": 9.12
+      }
+    ]
+  },
+  {
+    "start": 9.92,
+    "end": 10.58,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "歐",
+        "pinyin": "ōu",
+        "start": 9.91,
+        "end": 10.18
+      },
+      {
+        "word": "美",
+        "pinyin": "měi",
+        "start": 10.18,
+        "end": 10.32
+      },
+      {
+        "word": "吐",
+        "pinyin": "tǔ",
+        "start": 10.32,
+        "end": 10.58
+      }
+    ]
+  },
+  {
+    "start": 11.44,
+    "end": 12.06,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "歐",
+        "pinyin": "ōu",
+        "start": 11.35,
+        "end": 11.62
+      },
+      {
+        "word": "美",
+        "pinyin": "měi",
+        "start": 11.62,
+        "end": 11.8
+      },
+      {
+        "word": "吐",
+        "pinyin": "tǔ",
+        "start": 11.8,
+        "end": 12.06
+      }
+    ]
+  }
+]
