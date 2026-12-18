@@ -1,0 +1,95 @@
+[
+  {
+    "seriesId": "series_ff66f3",
+    "title": "test1",
+    "author": "Học Tiếng Trung",
+    "level": "Sơ cấp",
+    "views": "1",
+    "thumbnailUrl": "",
+    "description": "Video tự động tạo.",
+    "parts": [
+      {
+        "id": 4404182,
+        "title": "Phần 1",
+        "duration": "02:00",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/videos/series_ff66f3/video_2de84edc_part1.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_ff66f3/sub_2de84edc_part1.json"
+      },
+      {
+        "id": 2130955,
+        "title": "Phần 2",
+        "duration": "00:45",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/videos/series_ff66f3/video_2de84edc_part2.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_ff66f3/sub_2de84edc_part2.json"
+      }
+    ]
+  },
+  {
+    "seriesId": "series_b499de",
+    "title": "video hay",
+    "author": "Học Tiếng Trung",
+    "level": "Trung cấp",
+    "views": "1",
+    "thumbnailUrl": "",
+    "description": "Video tự động tạo.",
+    "parts": [
+      {
+        "id": 8170112,
+        "title": "Phần 1",
+        "duration": "01:49",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_8f4cfea8_part1.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/sub_8f4cfea8_part1.json"
+      }
+    ]
+  },
+  {
+    "seriesId": "series_3b8c28",
+    "title": "string",
+    "author": "Học Tiếng Trung",
+    "level": "Sơ cấp",
+    "views": "1",
+    "thumbnailUrl": "",
+    "description": "Video tự động tạo.",
+    "parts": [
+      {
+        "id": 13929397,
+        "title": "Phần 1",
+        "duration": "02:00",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_43b7c19e_part1.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/sub_43b7c19e_part1.json"
+      },
+      {
+        "id": 2385387,
+        "title": "Phần 2",
+        "duration": "00:30",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_43b7c19e_part2.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/sub_43b7c19e_part2.json"
+      }
+    ]
+  },
+  {
+    "seriesId": "bai1",
+    "title": "Bài 1: Chào hỏi cơ bản",
+    "author": "Học Tiếng Trung",
+    "level": "Sơ cấp",
+    "views": "1.2K",
+    "thumbnailUrl": "",
+    "description": "Trọn bộ 2 phần luyện nghe phản xạ chào hỏi.",
+    "parts": [
+      {
+        "id": 101,
+        "title": "Phần 1",
+        "duration": "02:00",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_part1.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/phu_de_data_part1.json"
+      },
+      {
+        "id": 102,
+        "title": "Phần 2",
+        "duration": "02:00",
+        "audioUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/video_part2.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/phu_de_data_part2.json"
+      }
+    ]
+  }
+]
