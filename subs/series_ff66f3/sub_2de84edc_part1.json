@@ -1,0 +1,1834 @@
+[
+  {
+    "start": 0,
+    "end": 9.56,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "word": "东",
+        "pinyin": "dōng",
+        "start": 0.48,
+        "end": 9.56
+      },
+      {
+        "word": "西",
+        "pinyin": "xī",
+        "start": 9.56,
+        "end": 9.56
+      }
+    ]
+  },
+  {
+    "start": 9.56,
+    "end": 10.4,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 9.56,
+        "end": 9.62
+      },
+      {
+        "word": "闭",
+        "pinyin": "bì",
+        "start": 9.62,
+        "end": 9.78
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 9.78,
+        "end": 9.88
+      },
+      {
+        "word": "羊",
+        "pinyin": "yáng",
+        "start": 9.88,
+        "end": 10.08
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 10.08,
+        "end": 10.4
+      }
+    ]
+  },
+  {
+    "start": 10.4,
+    "end": 11.44,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "一直",
+        "pinyin": "yì zhí",
+        "start": 10.4,
+        "end": 10.76
+      },
+      {
+        "word": "懂",
+        "pinyin": "dǒng",
+        "start": 10.76,
+        "end": 10.9
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 10.9,
+        "end": 11.02
+      },
+      {
+        "word": "懂",
+        "pinyin": "dǒng",
+        "start": 11.02,
+        "end": 11.16
+      },
+      {
+        "word": "气",
+        "pinyin": "qì",
+        "start": 11.16,
+        "end": 11.36
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 11.36,
+        "end": 11.44
+      }
+    ]
+  },
+  {
+    "start": 11.44,
+    "end": 11.86,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "不是",
+        "pinyin": "bú shì",
+        "start": 11.44,
+        "end": 11.86
+      }
+    ]
+  },
+  {
+    "start": 11.86,
+    "end": 13.28,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 11.86,
+        "end": 12.3
+      },
+      {
+        "word": "感",
+        "pinyin": "gǎn",
+        "start": 12.3,
+        "end": 12.42
+      },
+      {
+        "word": "觉",
+        "pinyin": "jué",
+        "start": 12.42,
+        "end": 12.52
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 12.52,
+        "end": 12.68
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 12.68,
+        "end": 12.8
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 12.8,
+        "end": 13.0
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 13.0,
+        "end": 13.28
+      }
+    ]
+  },
+  {
+    "start": 13.28,
+    "end": 14.4,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "帮",
+        "pinyin": "bāng",
+        "start": 13.28,
+        "end": 13.7
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 13.7,
+        "end": 13.82
+      },
+      {
+        "word": "提",
+        "pinyin": "tí",
+        "start": 13.82,
+        "end": 13.98
+      },
+      {
+        "word": "一下",
+        "pinyin": "yī xià",
+        "start": 13.98,
+        "end": 14.2
+      },
+      {
+        "word": "呗",
+        "pinyin": "bei",
+        "start": 14.2,
+        "end": 14.4
+      }
+    ]
+  },
+  {
+    "start": 14.4,
+    "end": 14.58,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 14.4,
+        "end": 14.58
+      }
+    ]
+  },
+  {
+    "start": 14.98,
+    "end": 16.22,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 14.98,
+        "end": 15.34
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 15.34,
+        "end": 15.62
+      },
+      {
+        "word": "穿",
+        "pinyin": "chuān",
+        "start": 15.62,
+        "end": 15.86
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 15.86,
+        "end": 16.02
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 16.02,
+        "end": 16.22
+      }
+    ]
+  },
+  {
+    "start": 16.22,
+    "end": 17.08,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "提",
+        "pinyin": "tí",
+        "start": 16.22,
+        "end": 16.6
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 16.6,
+        "end": 16.78
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 16.78,
+        "end": 16.94
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 16.94,
+        "end": 17.08
+      }
+    ]
+  },
+  {
+    "start": 17.88,
+    "end": 19.02,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 17.88,
+        "end": 18.24
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 18.24,
+        "end": 18.6
+      },
+      {
+        "word": "穿",
+        "pinyin": "chuān",
+        "start": 18.6,
+        "end": 18.7
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 18.7,
+        "end": 18.8
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 18.8,
+        "end": 18.92
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 18.92,
+        "end": 19.02
+      }
+    ]
+  },
+  {
+    "start": 19.02,
+    "end": 20.22,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 19.02,
+        "end": 19.66
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 19.66,
+        "end": 19.76
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 19.76,
+        "end": 19.9
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 19.9,
+        "end": 20.08
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 20.08,
+        "end": 20.22
+      }
+    ]
+  },
+  {
+    "start": 20.22,
+    "end": 21.6,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 20.22,
+        "end": 20.72
+      },
+      {
+        "word": "结",
+        "pinyin": "jié",
+        "start": 20.72,
+        "end": 20.88
+      },
+      {
+        "word": "操",
+        "pinyin": "cāo",
+        "start": 20.88,
+        "end": 21.04
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 21.04,
+        "end": 21.22
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 21.22,
+        "end": 21.6
+      }
+    ]
+  },
+  {
+    "start": 27.3,
+    "end": 27.66,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 27.3,
+        "end": 27.66
+      }
+    ]
+  },
+  {
+    "start": 29.26,
+    "end": 29.98,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 29.26,
+        "end": 29.62
+      },
+      {
+        "word": "怎么",
+        "pinyin": "zěn me",
+        "start": 29.62,
+        "end": 29.98
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 29.98,
+        "end": 29.98
+      },
+      {
+        "word": "他的",
+        "pinyin": "tā de",
+        "start": 29.98,
+        "end": 29.98
+      },
+      {
+        "word": "脑",
+        "pinyin": "nǎo",
+        "start": 29.98,
+        "end": 29.98
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 29.98,
+        "end": 29.98
+      }
+    ]
+  },
+  {
+    "start": 31.62,
+    "end": 33.42,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 31.62,
+        "end": 32.02
+      },
+      {
+        "word": "不要",
+        "pinyin": "bú yào",
+        "start": 32.02,
+        "end": 32.42
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "start": 32.42,
+        "end": 32.54
+      },
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 32.54,
+        "end": 32.62
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 32.62,
+        "end": 32.72
+      },
+      {
+        "word": "插",
+        "pinyin": "chā",
+        "start": 32.72,
+        "end": 32.88
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 32.88,
+        "end": 33.02
+      },
+      {
+        "word": "好不好",
+        "pinyin": "hǎo bù hǎo",
+        "start": 33.02,
+        "end": 33.42
+      }
+    ]
+  },
+  {
+    "start": 33.42,
+    "end": 34.72,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "小心",
+        "pinyin": "xiǎo xīn",
+        "start": 33.42,
+        "end": 33.84
+      },
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 33.84,
+        "end": 34.1
+      },
+      {
+        "word": "被",
+        "pinyin": "bèi",
+        "start": 34.1,
+        "end": 34.26
+      },
+      {
+        "word": "缝",
+        "pinyin": "fèng",
+        "start": 34.26,
+        "end": 34.44
+      },
+      {
+        "word": "号",
+        "pinyin": "hào",
+        "start": 34.44,
+        "end": 34.72
+      }
+    ]
+  },
+  {
+    "start": 34.72,
+    "end": 35.6,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 34.72,
+        "end": 35.18
+      },
+      {
+        "word": "插",
+        "pinyin": "chā",
+        "start": 35.18,
+        "end": 35.38
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 35.38,
+        "end": 35.6
+      }
+    ]
+  },
+  {
+    "start": 35.6,
+    "end": 36.86,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 35.6,
+        "end": 36.06
+      },
+      {
+        "word": "就是",
+        "pinyin": "jiù shì",
+        "start": 36.06,
+        "end": 36.22
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 36.22,
+        "end": 36.44
+      },
+      {
+        "word": "裤",
+        "pinyin": "kù",
+        "start": 36.44,
+        "end": 36.58
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 36.58,
+        "end": 36.7
+      },
+      {
+        "word": "穿",
+        "pinyin": "chuān",
+        "start": 36.7,
+        "end": 36.86
+      }
+    ]
+  },
+  {
+    "start": 36.86,
+    "end": 37.38,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "有",
+        "pinyin": "yǒu",
+        "start": 36.86,
+        "end": 37.06
+      },
+      {
+        "word": "点",
+        "pinyin": "diǎn",
+        "start": 37.06,
+        "end": 37.2
+      },
+      {
+        "word": "冷",
+        "pinyin": "lěng",
+        "start": 37.2,
+        "end": 37.38
+      }
+    ]
+  },
+  {
+    "start": 37.38,
+    "end": 38.64,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "所以",
+        "pinyin": "suǒ yǐ",
+        "start": 37.38,
+        "end": 37.92
+      },
+      {
+        "word": "活",
+        "pinyin": "huó",
+        "start": 37.92,
+        "end": 38.16
+      },
+      {
+        "word": "动",
+        "pinyin": "dòng",
+        "start": 38.16,
+        "end": 38.3
+      },
+      {
+        "word": "活",
+        "pinyin": "huó",
+        "start": 38.3,
+        "end": 38.46
+      },
+      {
+        "word": "动",
+        "pinyin": "dòng",
+        "start": 38.46,
+        "end": 38.64
+      }
+    ]
+  },
+  {
+    "start": 39.18,
+    "end": 40.8,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 39.1,
+        "end": 39.3
+      },
+      {
+        "word": "俩",
+        "pinyin": "liǎ",
+        "start": 39.3,
+        "end": 39.42
+      },
+      {
+        "word": "谁",
+        "pinyin": "shuí",
+        "start": 39.42,
+        "end": 39.56
+      },
+      {
+        "word": "帮",
+        "pinyin": "bāng",
+        "start": 39.56,
+        "end": 39.68
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 39.68,
+        "end": 39.82
+      },
+      {
+        "word": "插",
+        "pinyin": "chā",
+        "start": 39.82,
+        "end": 39.96
+      },
+      {
+        "word": "一下",
+        "pinyin": "yī xià",
+        "start": 39.96,
+        "end": 40.16
+      },
+      {
+        "word": "鼻",
+        "pinyin": "bí",
+        "start": 40.16,
+        "end": 40.3
+      },
+      {
+        "word": "涕",
+        "pinyin": "tì",
+        "start": 40.3,
+        "end": 40.44
+      },
+      {
+        "word": "啊",
+        "pinyin": "a",
+        "start": 40.44,
+        "end": 40.8
+      }
+    ]
+  },
+  {
+    "start": 40.8,
+    "end": 41.42,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 40.8,
+        "end": 41.42
+      }
+    ]
+  },
+  {
+    "start": 42.58,
+    "end": 42.98,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 42.58,
+        "end": 42.98
+      }
+    ]
+  },
+  {
+    "start": 42.98,
+    "end": 43.62,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 42.98,
+        "end": 43.62
+      }
+    ]
+  },
+  {
+    "start": 44.56,
+    "end": 44.96,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 44.56,
+        "end": 44.96
+      }
+    ]
+  },
+  {
+    "start": 44.96,
+    "end": 45.3,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 44.96,
+        "end": 45.3
+      }
+    ]
+  },
+  {
+    "start": 45.3,
+    "end": 46.0,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 45.3,
+        "end": 46.0
+      }
+    ]
+  },
+  {
+    "start": 46.0,
+    "end": 46.02,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 46.0,
+        "end": 46.02
+      }
+    ]
+  },
+  {
+    "start": 46.02,
+    "end": 46.3,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 46.02,
+        "end": 46.3
+      }
+    ]
+  },
+  {
+    "start": 47.04,
+    "end": 47.56,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "老",
+        "pinyin": "lǎo",
+        "start": 47.04,
+        "end": 47.44
+      },
+      {
+        "word": "大",
+        "pinyin": "dà",
+        "start": 47.44,
+        "end": 47.56
+      }
+    ]
+  },
+  {
+    "start": 47.56,
+    "end": 48.76,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "笑",
+        "pinyin": "xiào",
+        "start": 47.56,
+        "end": 48.12
+      },
+      {
+        "word": "语",
+        "pinyin": "yǔ",
+        "start": 48.12,
+        "end": 48.3
+      },
+      {
+        "word": "乐",
+        "pinyin": "lè",
+        "start": 48.3,
+        "end": 48.42
+      },
+      {
+        "word": "业",
+        "pinyin": "yè",
+        "start": 48.42,
+        "end": 48.76
+      }
+    ]
+  },
+  {
+    "start": 48.76,
+    "end": 48.98,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 48.76,
+        "end": 48.98
+      }
+    ]
+  },
+  {
+    "start": 49.58,
+    "end": 50.06,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "没有",
+        "pinyin": "méi yǒu",
+        "start": 49.5,
+        "end": 49.7
+      },
+      {
+        "word": "啊",
+        "pinyin": "a",
+        "start": 49.7,
+        "end": 50.06
+      }
+    ]
+  },
+  {
+    "start": 50.06,
+    "end": 51.7,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 50.06,
+        "end": 50.54
+      },
+      {
+        "word": "哪",
+        "pinyin": "nǎ",
+        "start": 50.54,
+        "end": 50.7
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 50.7,
+        "end": 50.9
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 50.9,
+        "end": 50.98
+      },
+      {
+        "word": "水",
+        "pinyin": "shuǐ",
+        "start": 50.98,
+        "end": 51.24
+      },
+      {
+        "word": "呢",
+        "pinyin": "ne",
+        "start": 51.24,
+        "end": 51.7
+      }
+    ]
+  },
+  {
+    "start": 52.32,
+    "end": 52.72,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 52.32,
+        "end": 52.72
+      }
+    ]
+  },
+  {
+    "start": 52.72,
+    "end": 53.02,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "哎",
+        "pinyin": "āi",
+        "start": 52.72,
+        "end": 53.02
+      }
+    ]
+  },
+  {
+    "start": 53.68,
+    "end": 54.3,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 53.62,
+        "end": 53.82
+      },
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "start": 53.82,
+        "end": 54.08
+      },
+      {
+        "word": "雨",
+        "pinyin": "yǔ",
+        "start": 54.08,
+        "end": 54.3
+      }
+    ]
+  },
+  {
+    "start": 54.3,
+    "end": 55.42,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "是我",
+        "pinyin": "shì wǒ",
+        "start": 54.3,
+        "end": 54.68
+      },
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 54.68,
+        "end": 54.78
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 54.78,
+        "end": 54.94
+      },
+      {
+        "word": "鼻",
+        "pinyin": "bí",
+        "start": 54.94,
+        "end": 55.12
+      },
+      {
+        "word": "涕",
+        "pinyin": "tì",
+        "start": 55.12,
+        "end": 55.24
+      },
+      {
+        "word": "呢",
+        "pinyin": "ne",
+        "start": 55.24,
+        "end": 55.42
+      }
+    ]
+  },
+  {
+    "start": 55.42,
+    "end": 56.46,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 55.42,
+        "end": 55.62
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 55.62,
+        "end": 55.76
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 55.9,
+        "end": 55.98
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 56.34,
+        "end": 56.34
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 56.46,
+        "end": 56.46
+      }
+    ]
+  },
+  {
+    "start": 56.46,
+    "end": 59.0,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "哎",
+        "pinyin": "āi",
+        "start": 56.46,
+        "end": 56.52
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 56.82,
+        "end": 56.82
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 57.12,
+        "end": 57.12
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 57.42,
+        "end": 57.42
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 57.5,
+        "end": 57.8
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 57.9,
+        "end": 57.9
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.22,
+        "end": 58.28
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.28,
+        "end": 58.28
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.28,
+        "end": 58.36
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.56,
+        "end": 58.56
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.56,
+        "end": 58.56
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.56,
+        "end": 58.56
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.56,
+        "end": 58.56
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.68,
+        "end": 58.68
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 58.68,
+        "end": 58.68
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 59.0,
+        "end": 59.0
+      },
+      {
+        "word": "甩",
+        "pinyin": "shuǎi",
+        "start": 59.0,
+        "end": 59.0
+      }
+    ]
+  },
+  {
+    "start": 72.44,
+    "end": 73.26,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 72.44,
+        "end": 73.26
+      }
+    ]
+  },
+  {
+    "start": 74.36,
+    "end": 75.18,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 74.36,
+        "end": 75.18
+      }
+    ]
+  },
+  {
+    "start": 75.18,
+    "end": 76.18,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 75.18,
+        "end": 76.18
+      }
+    ]
+  },
+  {
+    "start": 78.34,
+    "end": 79.16,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 78.34,
+        "end": 79.16
+      }
+    ]
+  },
+  {
+    "start": 79.16,
+    "end": 79.58,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 79.16,
+        "end": 79.58
+      }
+    ]
+  },
+  {
+    "start": 79.58,
+    "end": 80.12,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 79.58,
+        "end": 80.12
+      }
+    ]
+  },
+  {
+    "start": 80.12,
+    "end": 80.74,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 80.12,
+        "end": 80.74
+      }
+    ]
+  },
+  {
+    "start": 82.28,
+    "end": 83.1,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 82.28,
+        "end": 83.1
+      }
+    ]
+  },
+  {
+    "start": 83.1,
+    "end": 83.5,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 83.1,
+        "end": 83.5
+      }
+    ]
+  },
+  {
+    "start": 83.5,
+    "end": 84.36,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 83.5,
+        "end": 84.36
+      }
+    ]
+  },
+  {
+    "start": 84.36,
+    "end": 85.54,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "嗯",
+        "pinyin": "ń",
+        "start": 84.36,
+        "end": 85.54
+      }
+    ]
+  },
+  {
+    "start": 85.54,
+    "end": 86.58,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 85.54,
+        "end": 85.66
+      },
+      {
+        "word": "皮",
+        "pinyin": "pí",
+        "start": 85.66,
+        "end": 85.84
+      },
+      {
+        "word": "儿",
+        "pinyin": "ér",
+        "start": 85.84,
+        "end": 85.98
+      },
+      {
+        "word": "阳",
+        "pinyin": "yáng",
+        "start": 85.98,
+        "end": 86.18
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 86.18,
+        "end": 86.58
+      }
+    ]
+  },
+  {
+    "start": 86.58,
+    "end": 88.06,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 86.58,
+        "end": 87.02
+      },
+      {
+        "word": "懂",
+        "pinyin": "dǒng",
+        "start": 87.02,
+        "end": 87.3
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 87.3,
+        "end": 87.48
+      },
+      {
+        "word": "懂",
+        "pinyin": "dǒng",
+        "start": 87.48,
+        "end": 87.66
+      },
+      {
+        "word": "去",
+        "pinyin": "qù",
+        "start": 87.66,
+        "end": 87.92
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 87.92,
+        "end": 88.06
+      }
+    ]
+  },
+  {
+    "start": 88.06,
+    "end": 90.5,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "不是,",
+        "pinyin": "bú shì ,",
+        "start": 88.06,
+        "end": 88.6
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 88.94,
+        "end": 89.22
+      },
+      {
+        "word": "感覺",
+        "pinyin": "gǎn jué",
+        "start": 89.22,
+        "end": 89.44
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 89.44,
+        "end": 89.7
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 89.7,
+        "end": 89.88
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 89.88,
+        "end": 90.16
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 90.16,
+        "end": 90.5
+      }
+    ]
+  },
+  {
+    "start": 90.5,
+    "end": 92.28,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "帮",
+        "pinyin": "bāng",
+        "start": 90.5,
+        "end": 91.06
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 91.06,
+        "end": 91.24
+      },
+      {
+        "word": "提",
+        "pinyin": "tí",
+        "start": 91.24,
+        "end": 91.42
+      },
+      {
+        "word": "一下",
+        "pinyin": "yī xià",
+        "start": 91.42,
+        "end": 91.76
+      },
+      {
+        "word": "呗",
+        "pinyin": "bei",
+        "start": 91.76,
+        "end": 92.28
+      }
+    ]
+  },
+  {
+    "start": 92.28,
+    "end": 95.76,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 92.28,
+        "end": 93.24
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 93.24,
+        "end": 93.6
+      },
+      {
+        "word": "穿",
+        "pinyin": "chuān",
+        "start": 93.6,
+        "end": 93.9
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 93.9,
+        "end": 94.14
+      },
+      {
+        "word": "子,",
+        "pinyin": "zi ,",
+        "start": 94.14,
+        "end": 94.4
+      },
+      {
+        "word": "提",
+        "pinyin": "tí",
+        "start": 94.64,
+        "end": 94.92
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 94.92,
+        "end": 95.16
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 95.16,
+        "end": 95.38
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 95.38,
+        "end": 95.56
+      },
+      {
+        "word": "啊",
+        "pinyin": "a",
+        "start": 95.56,
+        "end": 95.76
+      }
+    ]
+  },
+  {
+    "start": 96.56,
+    "end": 98.16,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 96.56,
+        "end": 97.04
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 97.04,
+        "end": 97.52
+      },
+      {
+        "word": "穿",
+        "pinyin": "chuān",
+        "start": 97.52,
+        "end": 97.68
+      },
+      {
+        "word": "褲",
+        "pinyin": "kù",
+        "start": 97.68,
+        "end": 97.86
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 97.86,
+        "end": 98.0
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 98.0,
+        "end": 98.16
+      }
+    ]
+  },
+  {
+    "start": 98.16,
+    "end": 99.74,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 98.16,
+        "end": 98.98
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 98.98,
+        "end": 99.12
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 99.12,
+        "end": 99.32
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 99.32,
+        "end": 99.56
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 99.56,
+        "end": 99.74
+      }
+    ]
+  },
+  {
+    "start": 99.74,
+    "end": 101.64,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 99.74,
+        "end": 100.4
+      },
+      {
+        "word": "结",
+        "pinyin": "jié",
+        "start": 100.4,
+        "end": 100.62
+      },
+      {
+        "word": "操",
+        "pinyin": "cāo",
+        "start": 100.62,
+        "end": 100.84
+      },
+      {
+        "word": "掉",
+        "pinyin": "diào",
+        "start": 100.84,
+        "end": 101.06
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 101.06,
+        "end": 101.64
+      }
+    ]
+  },
+  {
+    "start": 115.04,
+    "end": 117.26,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 115.04,
+        "end": 115.52
+      },
+      {
+        "word": "不要",
+        "pinyin": "bú yào",
+        "start": 115.52,
+        "end": 116.0
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "start": 116.0,
+        "end": 116.16
+      },
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 116.16,
+        "end": 116.26
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 116.26,
+        "end": 116.4
+      },
+      {
+        "word": "插",
+        "pinyin": "chā",
+        "start": 116.4,
+        "end": 116.64
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 116.64,
+        "end": 116.82
+      },
+      {
+        "word": "好不好",
+        "pinyin": "hǎo bù hǎo",
+        "start": 116.82,
+        "end": 117.26
+      }
+    ]
+  },
+  {
+    "start": 117.26,
+    "end": 119.08,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "好,",
+        "pinyin": "hǎo ,",
+        "start": 117.26,
+        "end": 117.38
+      },
+      {
+        "word": "小心,",
+        "pinyin": "xiǎo xīn ,",
+        "start": 117.62,
+        "end": 117.92
+      },
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 118.08,
+        "end": 118.26
+      },
+      {
+        "word": "被",
+        "pinyin": "bèi",
+        "start": 118.26,
+        "end": 118.46
+      },
+      {
+        "word": "封",
+        "pinyin": "fēng",
+        "start": 118.46,
+        "end": 118.7
+      },
+      {
+        "word": "号",
+        "pinyin": "hào",
+        "start": 118.7,
+        "end": 119.08
+      }
+    ]
+  },
+  {
+    "start": 119.08,
+    "end": 120,
+    "vietnamese": "(Lỗi dịch)",
+    "words": [
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 119.08,
+        "end": 119.68
+      },
+      {
+        "word": "插",
+        "pinyin": "chā",
+        "start": 119.68,
+        "end": 119.96
+      },
+      {
+        "word": "边",
+        "pinyin": "biān",
+        "start": 119.96,
+        "end": 120
+      }
+    ]
+  }
+]
