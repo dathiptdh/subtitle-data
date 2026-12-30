@@ -1,0 +1,729 @@
+[
+  {
+    "start": 0,
+    "end": 1.38,
+    "vietnamese": "Người bạn gái không chê tôi nghèo",
+    "words": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 0,
+        "end": 0.14
+      },
+      {
+        "word": "嫌",
+        "pinyin": "xián",
+        "start": 0.14,
+        "end": 0.28
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 0.28,
+        "end": 0.42
+      },
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "word": "钱",
+        "pinyin": "qián",
+        "start": 0.56,
+        "end": 0.74
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 0.74,
+        "end": 0.88
+      },
+      {
+        "word": "女",
+        "pinyin": "nǚ",
+        "start": 0.88,
+        "end": 1.02
+      },
+      {
+        "word": "朋友",
+        "pinyin": "péng yǒu",
+        "start": 1.02,
+        "end": 1.38
+      }
+    ]
+  },
+  {
+    "start": 1.38,
+    "end": 1.88,
+    "vietnamese": "Ồ",
+    "words": [
+      {
+        "word": "哦",
+        "pinyin": "ó",
+        "start": 1.38,
+        "end": 1.88
+      }
+    ]
+  },
+  {
+    "start": 1.88,
+    "end": 4.12,
+    "vietnamese": "Bạn nói những điều này không thích hợp để ước nguyện đâu nhé",
+    "words": [
+      {
+        "word": "你说",
+        "pinyin": "nǐ shuō",
+        "start": 1.88,
+        "end": 2.42
+      },
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 2.42,
+        "end": 2.62
+      },
+      {
+        "word": "些",
+        "pinyin": "xiē",
+        "start": 2.62,
+        "end": 2.8
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 2.8,
+        "end": 3.22
+      },
+      {
+        "word": "适",
+        "pinyin": "shì",
+        "start": 3.22,
+        "end": 3.38
+      },
+      {
+        "word": "合",
+        "pinyin": "hé",
+        "start": 3.38,
+        "end": 3.52
+      },
+      {
+        "word": "许",
+        "pinyin": "xǔ",
+        "start": 3.52,
+        "end": 3.72
+      },
+      {
+        "word": "愿",
+        "pinyin": "yuàn",
+        "start": 3.72,
+        "end": 3.9
+      },
+      {
+        "word": "哦",
+        "pinyin": "ó",
+        "start": 3.9,
+        "end": 4.12
+      }
+    ]
+  },
+  {
+    "start": 4.12,
+    "end": 4.52,
+    "vietnamese": "Ồ",
+    "words": [
+      {
+        "word": "哦",
+        "pinyin": "ó",
+        "start": 4.12,
+        "end": 4.52
+      }
+    ]
+  },
+  {
+    "start": 4.52,
+    "end": 5.4,
+    "vietnamese": "Vậy thì phù hợp với cái gì?",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 4.52,
+        "end": 4.92
+      },
+      {
+        "word": "适",
+        "pinyin": "shì",
+        "start": 4.92,
+        "end": 5.06
+      },
+      {
+        "word": "合",
+        "pinyin": "hé",
+        "start": 5.06,
+        "end": 5.16
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 5.16,
+        "end": 5.4
+      }
+    ]
+  },
+  {
+    "start": 5.4,
+    "end": 6.34,
+    "vietnamese": "Thích hợp để mơ mộng",
+    "words": [
+      {
+        "word": "适",
+        "pinyin": "shì",
+        "start": 5.4,
+        "end": 5.86
+      },
+      {
+        "word": "合",
+        "pinyin": "hé",
+        "start": 5.86,
+        "end": 5.96
+      },
+      {
+        "word": "做",
+        "pinyin": "zuò",
+        "start": 5.96,
+        "end": 6.14
+      },
+      {
+        "word": "梦",
+        "pinyin": "mèng",
+        "start": 6.14,
+        "end": 6.34
+      }
+    ]
+  },
+  {
+    "start": 7.76,
+    "end": 10.3,
+    "vietnamese": "Không ngờ nhận thức của bạn về bản thân lại chính xác đến vậy đấy",
+    "words": [
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 7.76,
+        "end": 8.08
+      },
+      {
+        "word": "想",
+        "pinyin": "xiǎng",
+        "start": 8.08,
+        "end": 8.18
+      },
+      {
+        "word": "到",
+        "pinyin": "dào",
+        "start": 8.18,
+        "end": 8.3
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 8.3,
+        "end": 8.4
+      },
+      {
+        "word": "对",
+        "pinyin": "duì",
+        "start": 8.4,
+        "end": 8.52
+      },
+      {
+        "word": "自己",
+        "pinyin": "zì jǐ",
+        "start": 8.52,
+        "end": 8.7
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 8.7,
+        "end": 8.8
+      },
+      {
+        "word": "认",
+        "pinyin": "rèn",
+        "start": 8.8,
+        "end": 8.96
+      },
+      {
+        "word": "知",
+        "pinyin": "zhī",
+        "start": 8.96,
+        "end": 9.1
+      },
+      {
+        "word": "还",
+        "pinyin": "hái",
+        "start": 9.1,
+        "end": 9.48
+      },
+      {
+        "word": "挺",
+        "pinyin": "tǐng",
+        "start": 9.48,
+        "end": 9.66
+      },
+      {
+        "word": "精",
+        "pinyin": "jīng",
+        "start": 9.66,
+        "end": 9.8
+      },
+      {
+        "word": "准",
+        "pinyin": "zhǔn",
+        "start": 9.8,
+        "end": 10.0
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 10.0,
+        "end": 10.1
+      },
+      {
+        "word": "嘛",
+        "pinyin": "ma",
+        "start": 10.1,
+        "end": 10.3
+      }
+    ]
+  },
+  {
+    "start": 11.78,
+    "end": 12.82,
+    "vietnamese": "Vậy thì ước mơ của bạn là gì?",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 11.78,
+        "end": 12.1
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 12.1,
+        "end": 12.26
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 12.26,
+        "end": 12.48
+      },
+      {
+        "word": "愿",
+        "pinyin": "yuàn",
+        "start": 12.48,
+        "end": 12.66
+      },
+      {
+        "word": "望",
+        "pinyin": "wàng",
+        "start": 12.66,
+        "end": 12.82
+      }
+    ]
+  },
+  {
+    "start": 12.82,
+    "end": 14.8,
+    "vietnamese": "Tôi chỉ mong bệ hạ ăn chay mãi mãi.",
+    "words": [
+      {
+        "word": "我就",
+        "pinyin": "wǒ jiù",
+        "start": 12.82,
+        "end": 13.38
+      },
+      {
+        "word": "希望",
+        "pinyin": "xī wàng",
+        "start": 13.38,
+        "end": 13.62
+      },
+      {
+        "word": "你们",
+        "pinyin": "nǐ men",
+        "start": 13.62,
+        "end": 13.78
+      },
+      {
+        "word": "大",
+        "pinyin": "dà",
+        "start": 13.78,
+        "end": 13.96
+      },
+      {
+        "word": "王",
+        "pinyin": "wáng",
+        "start": 13.96,
+        "end": 14.12
+      },
+      {
+        "word": "永",
+        "pinyin": "yǒng",
+        "start": 14.12,
+        "end": 14.3
+      },
+      {
+        "word": "远",
+        "pinyin": "yuǎn",
+        "start": 14.3,
+        "end": 14.46
+      },
+      {
+        "word": "吃",
+        "pinyin": "chī",
+        "start": 14.46,
+        "end": 14.62
+      },
+      {
+        "word": "素",
+        "pinyin": "sù",
+        "start": 14.62,
+        "end": 14.8
+      }
+    ]
+  },
+  {
+    "start": 14.8,
+    "end": 16.02,
+    "vietnamese": "Như vậy tôi có thể sống lâu hơn một chút.",
+    "words": [
+      {
+        "word": "这样",
+        "pinyin": "zhè yàng",
+        "start": 14.8,
+        "end": 15.08
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 15.08,
+        "end": 15.22
+      },
+      {
+        "word": "可以",
+        "pinyin": "kě yǐ",
+        "start": 15.22,
+        "end": 15.36
+      },
+      {
+        "word": "活",
+        "pinyin": "huó",
+        "start": 15.36,
+        "end": 15.5
+      },
+      {
+        "word": "得",
+        "pinyin": "dé",
+        "start": 15.5,
+        "end": 15.6
+      },
+      {
+        "word": "久",
+        "pinyin": "jiǔ",
+        "start": 15.6,
+        "end": 15.76
+      },
+      {
+        "word": "一点",
+        "pinyin": "yì diǎn",
+        "start": 15.76,
+        "end": 16.02
+      }
+    ]
+  },
+  {
+    "start": 16.42,
+    "end": 17.04,
+    "vietnamese": "Ngoài ra thì",
+    "words": [
+      {
+        "word": "另外",
+        "pinyin": "lìng wài",
+        "start": 16.42,
+        "end": 16.74
+      },
+      {
+        "word": "就是",
+        "pinyin": "jiù shì",
+        "start": 16.74,
+        "end": 17.04
+      }
+    ]
+  },
+  {
+    "start": 17.04,
+    "end": 18.78,
+    "vietnamese": "Hai người các bạn vĩnh viễn đừng thăng chức",
+    "words": [
+      {
+        "word": "你们",
+        "pinyin": "nǐ men",
+        "start": 17.04,
+        "end": 17.44
+      },
+      {
+        "word": "两",
+        "pinyin": "liǎng",
+        "start": 17.44,
+        "end": 17.54
+      },
+      {
+        "word": "个",
+        "pinyin": "gè",
+        "start": 17.54,
+        "end": 17.66
+      },
+      {
+        "word": "永",
+        "pinyin": "yǒng",
+        "start": 17.66,
+        "end": 17.78
+      },
+      {
+        "word": "远",
+        "pinyin": "yuǎn",
+        "start": 17.78,
+        "end": 17.9
+      },
+      {
+        "word": "都",
+        "pinyin": "dōu",
+        "start": 17.9,
+        "end": 17.98
+      },
+      {
+        "word": "不要",
+        "pinyin": "bú yào",
+        "start": 17.98,
+        "end": 18.12
+      },
+      {
+        "word": "升",
+        "pinyin": "shēng",
+        "start": 18.12,
+        "end": 18.28
+      },
+      {
+        "word": "职",
+        "pinyin": "zhí",
+        "start": 18.28,
+        "end": 18.78
+      }
+    ]
+  },
+  {
+    "start": 19.36,
+    "end": 20.22,
+    "vietnamese": "Luôn ở bên tôi",
+    "words": [
+      {
+        "word": "一直",
+        "pinyin": "yì zhí",
+        "start": 19.36,
+        "end": 19.68
+      },
+      {
+        "word": "陪",
+        "pinyin": "péi",
+        "start": 19.68,
+        "end": 19.86
+      },
+      {
+        "word": "着",
+        "pinyin": "zhe",
+        "start": 19.86,
+        "end": 19.96
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 19.96,
+        "end": 20.22
+      }
+    ]
+  },
+  {
+    "start": 20.66,
+    "end": 21.64,
+    "vietnamese": "Ai sẵn sàng ở bên bạn",
+    "words": [
+      {
+        "word": "谁",
+        "pinyin": "shuí",
+        "start": 20.66,
+        "end": 20.98
+      },
+      {
+        "word": "愿",
+        "pinyin": "yuàn",
+        "start": 20.98,
+        "end": 21.16
+      },
+      {
+        "word": "意",
+        "pinyin": "yì",
+        "start": 21.16,
+        "end": 21.24
+      },
+      {
+        "word": "陪",
+        "pinyin": "péi",
+        "start": 21.24,
+        "end": 21.38
+      },
+      {
+        "word": "着",
+        "pinyin": "zhe",
+        "start": 21.38,
+        "end": 21.5
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 21.5,
+        "end": 21.64
+      }
+    ]
+  },
+  {
+    "start": 21.64,
+    "end": 22.16,
+    "vietnamese": "Cứ coi như tôi đã cố gắng rồi",
+    "words": [
+      {
+        "word": "就",
+        "pinyin": "jiù",
+        "start": 21.64,
+        "end": 21.8
+      },
+      {
+        "word": "当",
+        "pinyin": "dāng",
+        "start": 21.8,
+        "end": 22.04
+      },
+      {
+        "word": "劲",
+        "pinyin": "jìn",
+        "start": 22.04,
+        "end": 22.14
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 22.14,
+        "end": 22.16
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 22.16,
+        "end": 22.16
+      }
+    ]
+  },
+  {
+    "start": 22.16,
+    "end": 22.28,
+    "vietnamese": "Bạn làm thế nào",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 22.16,
+        "end": 22.28
+      },
+      {
+        "word": "怎么",
+        "pinyin": "zěn me",
+        "start": 22.28,
+        "end": 22.28
+      },
+      {
+        "word": "做",
+        "pinyin": "zuò",
+        "start": 22.28,
+        "end": 22.28
+      }
+    ]
+  },
+  {
+    "start": 22.28,
+    "end": 22.46,
+    "vietnamese": "Một mình tôi",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 22.28,
+        "end": 22.46
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 22.46,
+        "end": 22.46
+      },
+      {
+        "word": "人",
+        "pinyin": "rén",
+        "start": 22.46,
+        "end": 22.46
+      }
+    ]
+  },
+  {
+    "start": 22.46,
+    "end": 22.54,
+    "vietnamese": "Bạn làm thế nào",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 22.46,
+        "end": 22.54
+      },
+      {
+        "word": "怎麼",
+        "pinyin": "zěn me",
+        "start": 22.54,
+        "end": 22.54
+      },
+      {
+        "word": "做",
+        "pinyin": "zuò",
+        "start": 22.54,
+        "end": 22.54
+      }
+    ]
+  },
+  {
+    "start": 22.54,
+    "end": 22.62,
+    "vietnamese": "Tôi",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 22.54,
+        "end": 22.62
+      }
+    ]
+  }
+]
