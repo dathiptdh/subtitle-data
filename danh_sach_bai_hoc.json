@@ -1,5 +1,303 @@
 [
   {
+    "seriesId": "series_7a53d4",
+    "title": "Sinh tồn tận thế Zombie",
+    "author": "Hoc Tieng Trung",
+    "level": "Nâng Cao",
+    "views": "1",
+    "thumbnailUrl": "",
+    "description": "Không có mô tả",
+    "parts": [
+      {
+        "id": 15670570,
+        "title": "Phan 1",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part1.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part1.json"
+      },
+      {
+        "id": 10528926,
+        "title": "Phan 2",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part2.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part2.json"
+      },
+      {
+        "id": 9931698,
+        "title": "Phan 3",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part3.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part3.json"
+      },
+      {
+        "id": 3106582,
+        "title": "Phan 4",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part4.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part4.json"
+      },
+      {
+        "id": 12572951,
+        "title": "Phan 5",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part5.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part5.json"
+      },
+      {
+        "id": 3099206,
+        "title": "Phan 6",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part6.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part6.json"
+      },
+      {
+        "id": 12980494,
+        "title": "Phan 7",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part7.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part7.json"
+      },
+      {
+        "id": 10721658,
+        "title": "Phan 8",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part8.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part8.json"
+      },
+      {
+        "id": 3805749,
+        "title": "Phan 9",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part9.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part9.json"
+      },
+      {
+        "id": 6013873,
+        "title": "Phan 10",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part10.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part10.json"
+      },
+      {
+        "id": 6427670,
+        "title": "Phan 11",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part11.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part11.json"
+      },
+      {
+        "id": 12118073,
+        "title": "Phan 12",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part12.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part12.json"
+      },
+      {
+        "id": 2088671,
+        "title": "Phan 13",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part13.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part13.json"
+      },
+      {
+        "id": 13273839,
+        "title": "Phan 14",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part14.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part14.json"
+      },
+      {
+        "id": 16638374,
+        "title": "Phan 15",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part15.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part15.json"
+      },
+      {
+        "id": 12870051,
+        "title": "Phan 16",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part16.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part16.json"
+      },
+      {
+        "id": 1771518,
+        "title": "Phan 17",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part17.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part17.json"
+      },
+      {
+        "id": 15898938,
+        "title": "Phan 18",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part18.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part18.json"
+      },
+      {
+        "id": 12171029,
+        "title": "Phan 19",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part19.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part19.json"
+      },
+      {
+        "id": 7663787,
+        "title": "Phan 20",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part20.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part20.json"
+      },
+      {
+        "id": 2363503,
+        "title": "Phan 21",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part21.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part21.json"
+      },
+      {
+        "id": 5456407,
+        "title": "Phan 22",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part22.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part22.json"
+      },
+      {
+        "id": 9236621,
+        "title": "Phan 23",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part23.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part23.json"
+      },
+      {
+        "id": 13098756,
+        "title": "Phan 24",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part24.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part24.json"
+      },
+      {
+        "id": 3139626,
+        "title": "Phan 25",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part25.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part25.json"
+      },
+      {
+        "id": 2714878,
+        "title": "Phan 26",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part26.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part26.json"
+      },
+      {
+        "id": 16379478,
+        "title": "Phan 27",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part27.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part27.json"
+      },
+      {
+        "id": 6851150,
+        "title": "Phan 28",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part28.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part28.json"
+      },
+      {
+        "id": 13094295,
+        "title": "Phan 29",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part29.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part29.json"
+      },
+      {
+        "id": 6660682,
+        "title": "Phan 30",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part30.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part30.json"
+      },
+      {
+        "id": 5381639,
+        "title": "Phan 31",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part31.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part31.json"
+      },
+      {
+        "id": 6458763,
+        "title": "Phan 32",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part32.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part32.json"
+      },
+      {
+        "id": 6961414,
+        "title": "Phan 33",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part33.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part33.json"
+      },
+      {
+        "id": 10016758,
+        "title": "Phan 34",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part34.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part34.json"
+      },
+      {
+        "id": 15614933,
+        "title": "Phan 35",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part35.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part35.json"
+      },
+      {
+        "id": 12457255,
+        "title": "Phan 36",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part36.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part36.json"
+      },
+      {
+        "id": 6714204,
+        "title": "Phan 37",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part37.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part37.json"
+      },
+      {
+        "id": 12856558,
+        "title": "Phan 38",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part38.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part38.json"
+      },
+      {
+        "id": 2539283,
+        "title": "Phan 39",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part39.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part39.json"
+      },
+      {
+        "id": 10915390,
+        "title": "Phan 40",
+        "duration": "02:00",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part40.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part40.json"
+      },
+      {
+        "id": 3447854,
+        "title": "Phan 41",
+        "duration": "01:47",
+        "audioUrl": "https://github.com/dathiptdh/subtitle-data/releases/download/media-storage/video_series_7a53d4_part41.mp4",
+        "subUrl": "https://raw.githubusercontent.com/dathiptdh/subtitle-data/main/subs/series_7a53d4/sub_part41.json"
+      }
+    ]
+  },
+  {
     "seriesId": "series_070534",
     "title": "Bài 1: Doraemon và vùng đất băng giá",
     "author": "Hoc Tieng Trung",
