@@ -1,0 +1,254 @@
+[
+  {
+    "start": 0,
+    "end": 3.94,
+    "vietnamese": "Này, hãy xây dựng trái tim của tôi",
+    "words": [
+      {
+        "word": "僕",
+        "pinyin": "pú",
+        "start": 0.44,
+        "end": 0.44
+      },
+      {
+        "word": "の",
+        "pinyin": "の",
+        "start": 0.44,
+        "end": 0.78
+      },
+      {
+        "word": "心",
+        "pinyin": "xīn",
+        "start": 0.78,
+        "end": 1.4
+      },
+      {
+        "word": "を",
+        "pinyin": "を",
+        "start": 1.4,
+        "end": 2.08
+      },
+      {
+        "word": "作",
+        "pinyin": "zuò",
+        "start": 2.08,
+        "end": 2.52
+      },
+      {
+        "word": "って",
+        "pinyin": "って",
+        "start": 2.52,
+        "end": 3.14
+      },
+      {
+        "word": "よ",
+        "pinyin": "よ",
+        "start": 3.14,
+        "end": 3.94
+      }
+    ]
+  },
+  {
+    "start": 32.52,
+    "end": 33.92,
+    "vietnamese": "Hú hí",
+    "words": [
+      {
+        "word": "う",
+        "pinyin": "う",
+        "start": 32.52,
+        "end": 33.92
+      },
+      {
+        "word": "ー",
+        "pinyin": "ー",
+        "start": 33.92,
+        "end": 33.92
+      },
+      {
+        "word": "ふ",
+        "pinyin": "ふ",
+        "start": 33.92,
+        "end": 33.92
+      },
+      {
+        "word": "ー",
+        "pinyin": "ー",
+        "start": 33.92,
+        "end": 33.92
+      }
+    ]
+  },
+  {
+    "start": 37.2,
+    "end": 38.78,
+    "vietnamese": "Sau đó, hãy tạo nên trái tim của tôi đi",
+    "words": [
+      {
+        "word": "その",
+        "pinyin": "その",
+        "start": 37.2,
+        "end": 37.9
+      },
+      {
+        "word": "後",
+        "pinyin": "hòu",
+        "start": 37.9,
+        "end": 37.9
+      },
+      {
+        "word": "僕",
+        "pinyin": "pú",
+        "start": 38.08,
+        "end": 38.38
+      },
+      {
+        "word": "の",
+        "pinyin": "の",
+        "start": 38.38,
+        "end": 38.78
+      },
+      {
+        "word": "心",
+        "pinyin": "xīn",
+        "start": 38.78,
+        "end": 38.78
+      },
+      {
+        "word": "を",
+        "pinyin": "を",
+        "start": 38.78,
+        "end": 38.78
+      },
+      {
+        "word": "作",
+        "pinyin": "zuò",
+        "start": 38.78,
+        "end": 38.78
+      },
+      {
+        "word": "って",
+        "pinyin": "って",
+        "start": 38.78,
+        "end": 38.78
+      },
+      {
+        "word": "よ",
+        "pinyin": "よ",
+        "start": 38.78,
+        "end": 38.78
+      }
+    ]
+  },
+  {
+    "start": 47.16,
+    "end": 47.86,
+    "vietnamese": "Chỉ riêng em, khi cung điện mỉm cười",
+    "words": [
+      {
+        "word": "君",
+        "pinyin": "jūn",
+        "start": 47.16,
+        "end": 47.86
+      },
+      {
+        "word": "だけ",
+        "pinyin": "だけ",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "宮",
+        "pinyin": "gōng",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "が",
+        "pinyin": "が",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "笑",
+        "pinyin": "xiào",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "う",
+        "pinyin": "う",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "と",
+        "pinyin": "と",
+        "start": 47.86,
+        "end": 47.86
+      }
+    ]
+  },
+  {
+    "start": 47.86,
+    "end": 48.94,
+    "vietnamese": "Cảm ơn các bạn đã xem",
+    "words": [
+      {
+        "word": "君",
+        "pinyin": "jūn",
+        "start": 47.86,
+        "end": 47.86
+      },
+      {
+        "word": "だけ",
+        "pinyin": "だけ",
+        "start": 47.86,
+        "end": 47.88
+      },
+      {
+        "word": "ご",
+        "pinyin": "ご",
+        "start": 47.88,
+        "end": 47.9
+      },
+      {
+        "word": "視",
+        "pinyin": "shì",
+        "start": 47.9,
+        "end": 47.92
+      },
+      {
+        "word": "聴",
+        "pinyin": "tīng",
+        "start": 47.92,
+        "end": 48.76
+      },
+      {
+        "word": "ありがとうございました",
+        "pinyin": "ありがとうございました",
+        "start": 48.76,
+        "end": 48.94
+      }
+    ]
+  },
+  {
+    "start": 48.94,
+    "end": 54.12,
+    "vietnamese": "Cảm ơn các bạn đã xem",
+    "words": [
+      {
+        "word": "君",
+        "pinyin": "jūn",
+        "start": 48.94,
+        "end": 50.22
+      },
+      {
+        "word": "だけ",
+        "pinyin": "だけ",
+        "start": 50.22,
+        "end": 54.12
+      }
+    ]
+  }
+]

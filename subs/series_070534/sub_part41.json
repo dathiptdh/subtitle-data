@@ -1,0 +1,904 @@
+[
+  {
+    "start": 3.02,
+    "end": 3.8,
+    "vietnamese": "Không được rồi!",
+    "words": [
+      {
+        "word": "不行",
+        "pinyin": "bù xíng",
+        "start": 3.02,
+        "end": 3.5
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 3.5,
+        "end": 3.8
+      }
+    ]
+  },
+  {
+    "start": 3.8,
+    "end": 4.7,
+    "vietnamese": "Không kịp nữa rồi!",
+    "words": [
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 3.8,
+        "end": 4.14
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 4.14,
+        "end": 4.28
+      },
+      {
+        "word": "及",
+        "pinyin": "jí",
+        "start": 4.28,
+        "end": 4.46
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 4.46,
+        "end": 4.7
+      }
+    ]
+  },
+  {
+    "start": 47.34,
+    "end": 48.74,
+    "vietnamese": "Phụ đề tiếng Trung: Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "中",
+        "pinyin": "zhōng",
+        "start": 47.34,
+        "end": 48.74
+      },
+      {
+        "word": "文",
+        "pinyin": "wén",
+        "start": 48.74,
+        "end": 48.74
+      },
+      {
+        "word": "字",
+        "pinyin": "zì",
+        "start": 48.74,
+        "end": 48.74
+      },
+      {
+        "word": "幕",
+        "pinyin": "mù",
+        "start": 48.74,
+        "end": 48.74
+      },
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 48.74,
+        "end": 48.74
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 48.74,
+        "end": 48.74
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 48.74,
+        "end": 48.74
+      }
+    ]
+  },
+  {
+    "start": 73.86,
+    "end": 75.42,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 73.86,
+        "end": 74.78
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 74.78,
+        "end": 75.24
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 75.24,
+        "end": 75.42
+      }
+    ]
+  },
+  {
+    "start": 78.76,
+    "end": 78.9,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 78.76,
+        "end": 78.88
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 78.88,
+        "end": 78.88
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 78.88,
+        "end": 78.9
+      }
+    ]
+  },
+  {
+    "start": 78.9,
+    "end": 79.02,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 78.9,
+        "end": 78.9
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 78.9,
+        "end": 78.9
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 78.9,
+        "end": 79.02
+      }
+    ]
+  },
+  {
+    "start": 79.02,
+    "end": 80.04,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 79.02,
+        "end": 79.68
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 79.68,
+        "end": 80.02
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 80.02,
+        "end": 80.04
+      }
+    ]
+  },
+  {
+    "start": 80.04,
+    "end": 81.08,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 80.04,
+        "end": 80.88
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 80.88,
+        "end": 80.88
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 80.88,
+        "end": 81.08
+      }
+    ]
+  },
+  {
+    "start": 81.08,
+    "end": 82.6,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 81.08,
+        "end": 81.84
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 81.84,
+        "end": 82.24
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 82.24,
+        "end": 82.6
+      }
+    ]
+  },
+  {
+    "start": 82.6,
+    "end": 86.76,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 82.6,
+        "end": 82.6
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 82.6,
+        "end": 82.6
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 82.6,
+        "end": 86.76
+      }
+    ]
+  },
+  {
+    "start": 93.94,
+    "end": 98.02,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 93.94,
+        "end": 94.24
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 94.24,
+        "end": 94.88
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 94.88,
+        "end": 98.02
+      }
+    ]
+  },
+  {
+    "start": 98.02,
+    "end": 98.04,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 98.02,
+        "end": 98.02
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 98.02,
+        "end": 98.02
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 98.02,
+        "end": 98.04
+      }
+    ]
+  },
+  {
+    "start": 98.04,
+    "end": 98.7,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 98.04,
+        "end": 98.04
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 98.04,
+        "end": 98.04
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 98.04,
+        "end": 98.7
+      }
+    ]
+  },
+  {
+    "start": 98.7,
+    "end": 98.74,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 98.7,
+        "end": 98.74
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 98.74,
+        "end": 98.74
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 98.74,
+        "end": 98.74
+      }
+    ]
+  },
+  {
+    "start": 98.74,
+    "end": 98.98,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 98.74,
+        "end": 98.78
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 98.78,
+        "end": 98.78
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 98.78,
+        "end": 98.98
+      }
+    ]
+  },
+  {
+    "start": 98.98,
+    "end": 100.18,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 98.98,
+        "end": 98.98
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 98.98,
+        "end": 98.98
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 98.98,
+        "end": 100.18
+      }
+    ]
+  },
+  {
+    "start": 100.18,
+    "end": 100.78,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 100.18,
+        "end": 100.58
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 100.58,
+        "end": 100.58
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 100.58,
+        "end": 100.78
+      }
+    ]
+  },
+  {
+    "start": 100.78,
+    "end": 101.38,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 100.78,
+        "end": 100.98
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 100.98,
+        "end": 101.38
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 101.38,
+        "end": 101.38
+      }
+    ]
+  },
+  {
+    "start": 101.38,
+    "end": 101.7,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 101.38,
+        "end": 101.38
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 101.38,
+        "end": 101.38
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 101.38,
+        "end": 101.7
+      }
+    ]
+  },
+  {
+    "start": 101.7,
+    "end": 101.92,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 101.7,
+        "end": 101.78
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 101.78,
+        "end": 101.78
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 101.78,
+        "end": 101.92
+      }
+    ]
+  },
+  {
+    "start": 101.92,
+    "end": 103.04,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 101.92,
+        "end": 101.92
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 101.92,
+        "end": 101.92
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 101.92,
+        "end": 103.04
+      }
+    ]
+  },
+  {
+    "start": 103.04,
+    "end": 103.54,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 103.04,
+        "end": 103.16
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 103.16,
+        "end": 103.32
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 103.32,
+        "end": 103.54
+      }
+    ]
+  },
+  {
+    "start": 103.54,
+    "end": 104.66,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 103.54,
+        "end": 103.98
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 103.98,
+        "end": 104.26
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 104.26,
+        "end": 104.66
+      }
+    ]
+  },
+  {
+    "start": 104.66,
+    "end": 105.16,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 104.66,
+        "end": 104.66
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 104.66,
+        "end": 104.92
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 104.92,
+        "end": 105.16
+      }
+    ]
+  },
+  {
+    "start": 105.16,
+    "end": 105.26,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 105.16,
+        "end": 105.16
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 105.16,
+        "end": 105.16
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 105.16,
+        "end": 105.26
+      }
+    ]
+  },
+  {
+    "start": 105.26,
+    "end": 106.94,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 105.26,
+        "end": 105.26
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 105.26,
+        "end": 106.78
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 106.78,
+        "end": 106.94
+      }
+    ]
+  },
+  {
+    "start": 106.94,
+    "end": 107.9,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 106.94,
+        "end": 107.08
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 107.08,
+        "end": 107.48
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 107.48,
+        "end": 107.9
+      }
+    ]
+  },
+  {
+    "start": 107.9,
+    "end": 108.7,
+    "vietnamese": "Lý Tông Thịnh",
+    "words": [
+      {
+        "word": "李",
+        "pinyin": "lǐ",
+        "start": 107.9,
+        "end": 107.9
+      },
+      {
+        "word": "宗",
+        "pinyin": "zōng",
+        "start": 107.9,
+        "end": 108.52
+      },
+      {
+        "word": "盛",
+        "pinyin": "shèng",
+        "start": 108.52,
+        "end": 108.7
+      }
+    ]
+  },
+  {
+    "start": 108.7,
+    "end": 109.68,
+    "vietnamese": "Tôi đã gọi họ, nhưng tất cả đều không sao.",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 108.7,
+        "end": 108.7
+      },
+      {
+        "word": "把",
+        "pinyin": "bǎ",
+        "start": 108.7,
+        "end": 108.7
+      },
+      {
+        "word": "他们",
+        "pinyin": "tā men",
+        "start": 108.7,
+        "end": 108.7
+      },
+      {
+        "word": "招",
+        "pinyin": "zhāo",
+        "start": 108.7,
+        "end": 108.72
+      },
+      {
+        "word": "呼",
+        "pinyin": "hū",
+        "start": 108.72,
+        "end": 108.84
+      },
+      {
+        "word": "他们",
+        "pinyin": "tā men",
+        "start": 108.84,
+        "end": 109.0
+      },
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "start": 109.0,
+        "end": 109.12
+      },
+      {
+        "word": "全",
+        "pinyin": "quán",
+        "start": 109.12,
+        "end": 109.26
+      },
+      {
+        "word": "都",
+        "pinyin": "dōu",
+        "start": 109.26,
+        "end": 109.4
+      },
+      {
+        "word": "没事",
+        "pinyin": "méi shì",
+        "start": 109.4,
+        "end": 109.68
+      }
+    ]
+  },
+  {
+    "start": 110.22,
+    "end": 111.54,
+    "vietnamese": "Chúng tôi bây giờ cũng sẽ lập tức quay về.",
+    "words": [
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 110.22,
+        "end": 110.58
+      },
+      {
+        "word": "现在",
+        "pinyin": "xiàn zài",
+        "start": 110.58,
+        "end": 110.82
+      },
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "start": 110.82,
+        "end": 110.98
+      },
+      {
+        "word": "马",
+        "pinyin": "mǎ",
+        "start": 110.98,
+        "end": 111.08
+      },
+      {
+        "word": "上",
+        "pinyin": "shàng",
+        "start": 111.08,
+        "end": 111.16
+      },
+      {
+        "word": "回去",
+        "pinyin": "huí qù",
+        "start": 111.16,
+        "end": 111.54
+      }
+    ]
+  },
+  {
+    "start": 112.06,
+    "end": 112.7,
+    "vietnamese": "Không được.",
+    "words": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 112.06,
+        "end": 112.42
+      },
+      {
+        "word": "可以",
+        "pinyin": "kě yǐ",
+        "start": 112.42,
+        "end": 112.7
+      }
+    ]
+  },
+  {
+    "start": 112.7,
+    "end": 115.58,
+    "vietnamese": "Hiện tại quả thực quá nguy hiểm rồi.",
+    "words": [
+      {
+        "word": "现在",
+        "pinyin": "xiàn zài",
+        "start": 112.7,
+        "end": 113.38
+      },
+      {
+        "word": "果",
+        "pinyin": "guǒ",
+        "start": 113.38,
+        "end": 113.56
+      },
+      {
+        "word": "然",
+        "pinyin": "rán",
+        "start": 113.56,
+        "end": 113.64
+      },
+      {
+        "word": "太",
+        "pinyin": "tài",
+        "start": 113.64,
+        "end": 113.8
+      },
+      {
+        "word": "危",
+        "pinyin": "wēi",
+        "start": 113.8,
+        "end": 113.98
+      },
+      {
+        "word": "险",
+        "pinyin": "xiǎn",
+        "start": 113.98,
+        "end": 114.18
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 114.18,
+        "end": 115.58
+      }
+    ]
+  }
+]

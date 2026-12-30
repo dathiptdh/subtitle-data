@@ -1,0 +1,331 @@
+[
+  {
+    "start": 10.08,
+    "end": 10.5,
+    "vietnamese": "Rồi sau đó",
+    "words": [
+      {
+        "word": "然后",
+        "pinyin": "rán hòu",
+        "start": 10.08,
+        "end": 10.5
+      }
+    ]
+  },
+  {
+    "start": 18.82,
+    "end": 20.98,
+    "vietnamese": "Vừa nãy tôi đã thổi giai điệu của sự tiến lên",
+    "words": [
+      {
+        "word": "刚",
+        "pinyin": "gāng",
+        "start": 18.82,
+        "end": 19.24
+      },
+      {
+        "word": "刚",
+        "pinyin": "gāng",
+        "start": 19.24,
+        "end": 19.36
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 19.36,
+        "end": 19.52
+      },
+      {
+        "word": "吹",
+        "pinyin": "chuī",
+        "start": 19.52,
+        "end": 19.68
+      },
+      {
+        "word": "的是",
+        "pinyin": "de shì",
+        "start": 19.68,
+        "end": 19.92
+      },
+      {
+        "word": "前",
+        "pinyin": "qián",
+        "start": 19.92,
+        "end": 20.14
+      },
+      {
+        "word": "进",
+        "pinyin": "jìn",
+        "start": 20.14,
+        "end": 20.32
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 20.32,
+        "end": 20.48
+      },
+      {
+        "word": "曲",
+        "pinyin": "qū",
+        "start": 20.48,
+        "end": 20.66
+      },
+      {
+        "word": "子",
+        "pinyin": "zi",
+        "start": 20.66,
+        "end": 20.98
+      }
+    ]
+  },
+  {
+    "start": 20.98,
+    "end": 23.6,
+    "vietnamese": "Tốc độ tối đa của anh ấy có thể đạt tới 200 km/h",
+    "words": [
+      {
+        "word": "他的",
+        "pinyin": "tā de",
+        "start": 20.98,
+        "end": 21.52
+      },
+      {
+        "word": "最",
+        "pinyin": "zuì",
+        "start": 21.52,
+        "end": 21.72
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 21.72,
+        "end": 21.94
+      },
+      {
+        "word": "时",
+        "pinyin": "shí",
+        "start": 21.94,
+        "end": 22.14
+      },
+      {
+        "word": "速",
+        "pinyin": "sù",
+        "start": 22.14,
+        "end": 22.38
+      },
+      {
+        "word": "可以",
+        "pinyin": "kě yǐ",
+        "start": 22.38,
+        "end": 22.64
+      },
+      {
+        "word": "达",
+        "pinyin": "dá",
+        "start": 22.64,
+        "end": 22.78
+      },
+      {
+        "word": "到",
+        "pinyin": "dào",
+        "start": 22.78,
+        "end": 22.9
+      },
+      {
+        "word": "200",
+        "pinyin": "200",
+        "start": 22.9,
+        "end": 23.16
+      },
+      {
+        "word": "公",
+        "pinyin": "gōng",
+        "start": 23.16,
+        "end": 23.44
+      },
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "start": 23.44,
+        "end": 23.6
+      }
+    ]
+  },
+  {
+    "start": 43.66,
+    "end": 44.54,
+    "vietnamese": "Là",
+    "words": [
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 43.66,
+        "end": 44.54
+      }
+    ]
+  },
+  {
+    "start": 44.54,
+    "end": 45.06,
+    "vietnamese": "Ma sát",
+    "words": [
+      {
+        "word": "摩",
+        "pinyin": "mó",
+        "start": 44.54,
+        "end": 44.98
+      },
+      {
+        "word": "擦",
+        "pinyin": "cā",
+        "start": 44.98,
+        "end": 45.06
+      }
+    ]
+  },
+  {
+    "start": 45.06,
+    "end": 60.76,
+    "vietnamese": "Vậy thì chúng ta nhanh lên khởi hành thôi",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 45.06,
+        "end": 45.18
+      },
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 45.18,
+        "end": 45.2
+      },
+      {
+        "word": "快",
+        "pinyin": "kuài",
+        "start": 45.2,
+        "end": 46.52
+      },
+      {
+        "word": "点",
+        "pinyin": "diǎn",
+        "start": 46.52,
+        "end": 48.76
+      },
+      {
+        "word": "出",
+        "pinyin": "chū",
+        "start": 48.76,
+        "end": 60.74
+      },
+      {
+        "word": "发",
+        "pinyin": "fā",
+        "start": 60.74,
+        "end": 60.76
+      }
+    ]
+  },
+  {
+    "start": 60.76,
+    "end": 62.22,
+    "vietnamese": "Đang bận đây này",
+    "words": [
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "start": 60.76,
+        "end": 61.28
+      },
+      {
+        "word": "忙",
+        "pinyin": "máng",
+        "start": 61.28,
+        "end": 61.52
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 61.52,
+        "end": 61.72
+      },
+      {
+        "word": "啦",
+        "pinyin": "la",
+        "start": 61.72,
+        "end": 62.22
+      }
+    ]
+  },
+  {
+    "start": 62.22,
+    "end": 63.14,
+    "vietnamese": "Bạn đang làm gì vậy?",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 62.22,
+        "end": 62.5
+      },
+      {
+        "word": "做",
+        "pinyin": "zuò",
+        "start": 62.5,
+        "end": 62.74
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 62.74,
+        "end": 63.14
+      }
+    ]
+  },
+  {
+    "start": 105.1,
+    "end": 106.5,
+    "vietnamese": "À",
+    "words": [
+      {
+        "word": "啊",
+        "pinyin": "a",
+        "start": 105.1,
+        "end": 106.5
+      }
+    ]
+  },
+  {
+    "start": 106.5,
+    "end": 106.96,
+    "vietnamese": "À",
+    "words": [
+      {
+        "word": "啊",
+        "pinyin": "a",
+        "start": 106.5,
+        "end": 106.96
+      }
+    ]
+  },
+  {
+    "start": 112.76,
+    "end": 113.98,
+    "vietnamese": "Thật là...",
+    "words": [
+      {
+        "word": "真",
+        "pinyin": "zhēn",
+        "start": 112.68,
+        "end": 113.38
+      },
+      {
+        "word": "是的",
+        "pinyin": "shì de",
+        "start": 113.38,
+        "end": 113.98
+      }
+    ]
+  }
+]
