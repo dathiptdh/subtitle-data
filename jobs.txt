@@ -1,0 +1,5 @@
+#https://www.youtube.com/watch?v=xxxx|Bài 10: Chào hỏi|Sơ cấp|Hội thoại chào hỏi cơ bản
+#https://www.bilibili.com/video/BVxxxx|Bài 11: Mua sắm|Trung cấp|Từ vựng mua bán
+# Dòng bắt đầu bằng # sẽ bỏ qua         link|tiêu đề|trình độ|mô tả
+https://youtu.be/2wAQ70C47p4?si=mnUX8wMep_0cIcyE|Bài 1: Doraemon và vùng đất băng giá|Nâng Cao|Không có mô tả
+https://youtu.be/WMh0P5UYD3E?si=56BohAzOUitV4p6u|Sinh tồn tận thế Zombie|Nâng Cao|Không có mô tả
