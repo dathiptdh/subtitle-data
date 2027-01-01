@@ -1,0 +1,2289 @@
+[
+  {
+    "start": 1.98,
+    "end": 3.76,
+    "vietnamese": "Vậy hiệu quả của chiếc quan tài đó là gì?",
+    "words": [
+      {
+        "word": "那么",
+        "pinyin": "nà me",
+        "start": 1.98,
+        "end": 2.3
+      },
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 2.3,
+        "end": 2.46
+      },
+      {
+        "word": "棺",
+        "pinyin": "guān",
+        "start": 2.46,
+        "end": 2.64
+      },
+      {
+        "word": "材",
+        "pinyin": "cái",
+        "start": 2.64,
+        "end": 2.82
+      },
+      {
+        "word": "定",
+        "pinyin": "dìng",
+        "start": 2.82,
+        "end": 2.92
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 2.92,
+        "end": 3.04
+      },
+      {
+        "word": "效",
+        "pinyin": "xiào",
+        "start": 3.04,
+        "end": 3.18
+      },
+      {
+        "word": "果",
+        "pinyin": "guǒ",
+        "start": 3.18,
+        "end": 3.34
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 3.34,
+        "end": 3.48
+      },
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 3.48,
+        "end": 3.76
+      }
+    ]
+  },
+  {
+    "start": 5.78,
+    "end": 6.6,
+    "vietnamese": "Tôi nói cho bạn biết",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 5.78,
+        "end": 6.1
+      },
+      {
+        "word": "告诉",
+        "pinyin": "gào sù",
+        "start": 6.1,
+        "end": 6.34
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 6.34,
+        "end": 6.6
+      }
+    ]
+  },
+  {
+    "start": 7.12,
+    "end": 9.54,
+    "vietnamese": "Hồn này được định là một vật tích tụ lời nguyền tối hậu, chỉ xuất hiện một lần duy nhất trong kiếp sống.",
+    "words": [
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 7.12,
+        "end": 7.44
+      },
+      {
+        "word": "魂",
+        "pinyin": "hún",
+        "start": 7.44,
+        "end": 7.6
+      },
+      {
+        "word": "定",
+        "pinyin": "dìng",
+        "start": 7.6,
+        "end": 7.74
+      },
+      {
+        "word": "为",
+        "pinyin": "wèi",
+        "start": 7.74,
+        "end": 7.88
+      },
+      {
+        "word": "一次",
+        "pinyin": "yī cì",
+        "start": 7.88,
+        "end": 8.12
+      },
+      {
+        "word": "性",
+        "pinyin": "xìng",
+        "start": 8.12,
+        "end": 8.36
+      },
+      {
+        "word": "终",
+        "pinyin": "zhōng",
+        "start": 8.36,
+        "end": 8.54
+      },
+      {
+        "word": "极",
+        "pinyin": "jí",
+        "start": 8.54,
+        "end": 8.68
+      },
+      {
+        "word": "诅",
+        "pinyin": "zǔ",
+        "start": 8.68,
+        "end": 8.86
+      },
+      {
+        "word": "积",
+        "pinyin": "jī",
+        "start": 8.86,
+        "end": 9.12
+      },
+      {
+        "word": "生",
+        "pinyin": "shēng",
+        "start": 9.12,
+        "end": 9.28
+      },
+      {
+        "word": "之",
+        "pinyin": "zhī",
+        "start": 9.28,
+        "end": 9.4
+      },
+      {
+        "word": "物",
+        "pinyin": "wù",
+        "start": 9.4,
+        "end": 9.54
+      }
+    ]
+  },
+  {
+    "start": 9.54,
+    "end": 11.02,
+    "vietnamese": "Giết người không vướng nhân quả",
+    "words": [
+      {
+        "word": "杀",
+        "pinyin": "shā",
+        "start": 9.54,
+        "end": 10.16
+      },
+      {
+        "word": "人",
+        "pinyin": "rén",
+        "start": 10.16,
+        "end": 10.3
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 10.3,
+        "end": 10.44
+      },
+      {
+        "word": "沾",
+        "pinyin": "zhān",
+        "start": 10.44,
+        "end": 10.54
+      },
+      {
+        "word": "染",
+        "pinyin": "rǎn",
+        "start": 10.54,
+        "end": 10.7
+      },
+      {
+        "word": "因",
+        "pinyin": "yīn",
+        "start": 10.7,
+        "end": 10.84
+      },
+      {
+        "word": "果",
+        "pinyin": "guǒ",
+        "start": 10.84,
+        "end": 11.02
+      }
+    ]
+  },
+  {
+    "start": 11.02,
+    "end": 12.9,
+    "vietnamese": "Có thể tránh được lời trăng trối của người đã khuất",
+    "words": [
+      {
+        "word": "可",
+        "pinyin": "kě",
+        "start": 11.02,
+        "end": 11.64
+      },
+      {
+        "word": "避",
+        "pinyin": "bì",
+        "start": 11.64,
+        "end": 11.8
+      },
+      {
+        "word": "免",
+        "pinyin": "miǎn",
+        "start": 11.8,
+        "end": 11.92
+      },
+      {
+        "word": "死",
+        "pinyin": "sǐ",
+        "start": 11.92,
+        "end": 12.1
+      },
+      {
+        "word": "者",
+        "pinyin": "zhě",
+        "start": 12.1,
+        "end": 12.26
+      },
+      {
+        "word": "化",
+        "pinyin": "huà",
+        "start": 12.26,
+        "end": 12.4
+      },
+      {
+        "word": "鬼",
+        "pinyin": "guǐ",
+        "start": 12.4,
+        "end": 12.56
+      },
+      {
+        "word": "所",
+        "pinyin": "suǒ",
+        "start": 12.56,
+        "end": 12.7
+      },
+      {
+        "word": "命",
+        "pinyin": "mìng",
+        "start": 12.7,
+        "end": 12.9
+      }
+    ]
+  },
+  {
+    "start": 12.9,
+    "end": 14.1,
+    "vietnamese": "Đối với cao cấp lệ quỷ",
+    "words": [
+      {
+        "word": "对",
+        "pinyin": "duì",
+        "start": 12.9,
+        "end": 13.46
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 13.46,
+        "end": 13.66
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "start": 13.66,
+        "end": 13.8
+      },
+      {
+        "word": "厉",
+        "pinyin": "lì",
+        "start": 13.8,
+        "end": 13.94
+      },
+      {
+        "word": "鬼",
+        "pinyin": "guǐ",
+        "start": 13.94,
+        "end": 14.1
+      }
+    ]
+  },
+  {
+    "start": 14.1,
+    "end": 15.36,
+    "vietnamese": "Có thể phong ấn linh hồn trong ba mươi giây",
+    "words": [
+      {
+        "word": "可",
+        "pinyin": "kě",
+        "start": 14.1,
+        "end": 14.52
+      },
+      {
+        "word": "封",
+        "pinyin": "fēng",
+        "start": 14.52,
+        "end": 14.68
+      },
+      {
+        "word": "魂",
+        "pinyin": "hún",
+        "start": 14.68,
+        "end": 14.86
+      },
+      {
+        "word": "三",
+        "pinyin": "sān",
+        "start": 14.86,
+        "end": 15.06
+      },
+      {
+        "word": "十",
+        "pinyin": "shí",
+        "start": 15.06,
+        "end": 15.18
+      },
+      {
+        "word": "秒",
+        "pinyin": "miǎo",
+        "start": 15.18,
+        "end": 15.36
+      }
+    ]
+  },
+  {
+    "start": 15.36,
+    "end": 17.22,
+    "vietnamese": "Là món đồ tuyệt phẩm cứu mạng trong tình thế tuyệt vọng",
+    "words": [
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 15.36,
+        "end": 15.8
+      },
+      {
+        "word": "绝",
+        "pinyin": "jué",
+        "start": 15.8,
+        "end": 15.98
+      },
+      {
+        "word": "境",
+        "pinyin": "jìng",
+        "start": 15.98,
+        "end": 16.14
+      },
+      {
+        "word": "保",
+        "pinyin": "bǎo",
+        "start": 16.14,
+        "end": 16.28
+      },
+      {
+        "word": "命",
+        "pinyin": "mìng",
+        "start": 16.28,
+        "end": 16.44
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 16.44,
+        "end": 16.56
+      },
+      {
+        "word": "极",
+        "pinyin": "jí",
+        "start": 16.56,
+        "end": 16.76
+      },
+      {
+        "word": "品",
+        "pinyin": "pǐn",
+        "start": 16.76,
+        "end": 16.92
+      },
+      {
+        "word": "道",
+        "pinyin": "dào",
+        "start": 16.92,
+        "end": 17.06
+      },
+      {
+        "word": "具",
+        "pinyin": "jù",
+        "start": 17.06,
+        "end": 17.22
+      }
+    ]
+  },
+  {
+    "start": 18.4,
+    "end": 18.88,
+    "vietnamese": "He he",
+    "words": [
+      {
+        "word": "嘿",
+        "pinyin": "hēi",
+        "start": 18.4,
+        "end": 18.72
+      },
+      {
+        "word": "嘿",
+        "pinyin": "hēi",
+        "start": 18.72,
+        "end": 18.88
+      }
+    ]
+  },
+  {
+    "start": 19.72,
+    "end": 20.76,
+    "vietnamese": "Vậy thì bạn mạnh thế này",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 19.72,
+        "end": 20.04
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 20.04,
+        "end": 20.2
+      },
+      {
+        "word": "这么",
+        "pinyin": "zhè me",
+        "start": 20.2,
+        "end": 20.44
+      },
+      {
+        "word": "强",
+        "pinyin": "qiáng",
+        "start": 20.44,
+        "end": 20.76
+      }
+    ]
+  },
+  {
+    "start": 21.14,
+    "end": 23.22,
+    "vietnamese": "Bạn có thể thêm một thông tin liên hệ nào đó ngoài đời thực không?",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 21.14,
+        "end": 21.46
+      },
+      {
+        "word": "现",
+        "pinyin": "xiàn",
+        "start": 21.46,
+        "end": 21.64
+      },
+      {
+        "word": "实",
+        "pinyin": "shí",
+        "start": 21.64,
+        "end": 21.8
+      },
+      {
+        "word": "可以",
+        "pinyin": "kě yǐ",
+        "start": 21.8,
+        "end": 22.02
+      },
+      {
+        "word": "加",
+        "pinyin": "jiā",
+        "start": 22.02,
+        "end": 22.2
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 22.2,
+        "end": 22.36
+      },
+      {
+        "word": "联",
+        "pinyin": "lián",
+        "start": 22.36,
+        "end": 22.52
+      },
+      {
+        "word": "系",
+        "pinyin": "xì",
+        "start": 22.52,
+        "end": 22.66
+      },
+      {
+        "word": "方",
+        "pinyin": "fāng",
+        "start": 22.66,
+        "end": 22.84
+      },
+      {
+        "word": "式",
+        "pinyin": "shì",
+        "start": 22.84,
+        "end": 23.02
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 23.02,
+        "end": 23.22
+      }
+    ]
+  },
+  {
+    "start": 25.78,
+    "end": 26.42,
+    "vietnamese": "Không hứng thú",
+    "words": [
+      {
+        "word": "没",
+        "pinyin": "méi",
+        "start": 25.78,
+        "end": 26.1
+      },
+      {
+        "word": "兴",
+        "pinyin": "xīng",
+        "start": 26.1,
+        "end": 26.26
+      },
+      {
+        "word": "趣",
+        "pinyin": "qù",
+        "start": 26.26,
+        "end": 26.42
+      }
+    ]
+  },
+  {
+    "start": 26.42,
+    "end": 28.16,
+    "vietnamese": "Tôi và bạn không cùng đẳng cấp đâu",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 26.42,
+        "end": 27.04
+      },
+      {
+        "word": "与",
+        "pinyin": "yǔ",
+        "start": 27.04,
+        "end": 27.18
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 27.18,
+        "end": 27.28
+      },
+      {
+        "word": "不是",
+        "pinyin": "bú shì",
+        "start": 27.28,
+        "end": 27.5
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 27.5,
+        "end": 27.7
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "start": 27.7,
+        "end": 27.84
+      },
+      {
+        "word": "别",
+        "pinyin": "bié",
+        "start": 27.84,
+        "end": 28.0
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 28.0,
+        "end": 28.16
+      }
+    ]
+  },
+  {
+    "start": 28.62,
+    "end": 29.78,
+    "vietnamese": "Sau sự việc lần này",
+    "words": [
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 28.62,
+        "end": 28.94
+      },
+      {
+        "word": "一次",
+        "pinyin": "yī cì",
+        "start": 28.94,
+        "end": 29.12
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 29.12,
+        "end": 29.3
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 29.3,
+        "end": 29.38
+      },
+      {
+        "word": "过",
+        "pinyin": "guò",
+        "start": 29.38,
+        "end": 29.54
+      },
+      {
+        "word": "后",
+        "pinyin": "hòu",
+        "start": 29.54,
+        "end": 29.78
+      }
+    ]
+  },
+  {
+    "start": 29.78,
+    "end": 31.44,
+    "vietnamese": "Tôi đoán là tôi sẽ lên khu cao cấp rồi",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 29.78,
+        "end": 30.26
+      },
+      {
+        "word": "估",
+        "pinyin": "gū",
+        "start": 30.26,
+        "end": 30.4
+      },
+      {
+        "word": "计",
+        "pinyin": "jì",
+        "start": 30.4,
+        "end": 30.52
+      },
+      {
+        "word": "就",
+        "pinyin": "jiù",
+        "start": 30.52,
+        "end": 30.62
+      },
+      {
+        "word": "上",
+        "pinyin": "shàng",
+        "start": 30.62,
+        "end": 30.78
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 30.78,
+        "end": 30.94
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "start": 30.94,
+        "end": 31.1
+      },
+      {
+        "word": "区",
+        "pinyin": "qū",
+        "start": 31.1,
+        "end": 31.26
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 31.26,
+        "end": 31.44
+      }
+    ]
+  },
+  {
+    "start": 32.6,
+    "end": 32.92,
+    "vietnamese": "Vậy thì",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 32.6,
+        "end": 32.92
+      }
+    ]
+  },
+  {
+    "start": 32.92,
+    "end": 34.02,
+    "vietnamese": "Vậy thì bạn giữ gìn sức khỏe nhé",
+    "words": [
+      {
+        "word": "那",
+        "pinyin": "nà",
+        "start": 32.92,
+        "end": 33.46
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 33.46,
+        "end": 33.62
+      },
+      {
+        "word": "保",
+        "pinyin": "bǎo",
+        "start": 33.62,
+        "end": 33.78
+      },
+      {
+        "word": "重",
+        "pinyin": "zhòng",
+        "start": 33.78,
+        "end": 34.02
+      }
+    ]
+  },
+  {
+    "start": 35.04,
+    "end": 35.68,
+    "vietnamese": "Giữ gìn sức khỏe",
+    "words": [
+      {
+        "word": "保",
+        "pinyin": "bǎo",
+        "start": 35.04,
+        "end": 35.36
+      },
+      {
+        "word": "重",
+        "pinyin": "zhòng",
+        "start": 35.36,
+        "end": 35.68
+      }
+    ]
+  },
+  {
+    "start": 37.44,
+    "end": 38.08,
+    "vietnamese": "Không không không",
+    "words": [
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 37.44,
+        "end": 37.76
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 37.76,
+        "end": 37.9
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 37.9,
+        "end": 38.08
+      }
+    ]
+  },
+  {
+    "start": 38.64,
+    "end": 39.76,
+    "vietnamese": "Tôi thậm chí còn hơi mong đợi nữa",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 38.64,
+        "end": 38.96
+      },
+      {
+        "word": "甚",
+        "pinyin": "shèn",
+        "start": 38.96,
+        "end": 39.1
+      },
+      {
+        "word": "至",
+        "pinyin": "zhì",
+        "start": 39.1,
+        "end": 39.2
+      },
+      {
+        "word": "有",
+        "pinyin": "yǒu",
+        "start": 39.2,
+        "end": 39.32
+      },
+      {
+        "word": "些",
+        "pinyin": "xiē",
+        "start": 39.32,
+        "end": 39.44
+      },
+      {
+        "word": "期",
+        "pinyin": "qī",
+        "start": 39.44,
+        "end": 39.6
+      },
+      {
+        "word": "待",
+        "pinyin": "dài",
+        "start": 39.6,
+        "end": 39.76
+      }
+    ]
+  },
+  {
+    "start": 40.88,
+    "end": 41.92,
+    "vietnamese": "Nếu không có chuyện gì bất ngờ xảy ra thì",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 40.88,
+        "end": 41.2
+      },
+      {
+        "word": "不",
+        "pinyin": "bù",
+        "start": 41.2,
+        "end": 41.32
+      },
+      {
+        "word": "出",
+        "pinyin": "chū",
+        "start": 41.32,
+        "end": 41.42
+      },
+      {
+        "word": "意",
+        "pinyin": "yì",
+        "start": 41.42,
+        "end": 41.54
+      },
+      {
+        "word": "外",
+        "pinyin": "wài",
+        "start": 41.54,
+        "end": 41.66
+      },
+      {
+        "word": "的话",
+        "pinyin": "de huà",
+        "start": 41.66,
+        "end": 41.92
+      }
+    ]
+  },
+  {
+    "start": 42.4,
+    "end": 44.04,
+    "vietnamese": "tương lai cậu cũng nên có thể đến được khu cao cấp",
+    "words": [
+      {
+        "word": "未",
+        "pinyin": "wèi",
+        "start": 42.4,
+        "end": 42.72
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 42.72,
+        "end": 42.86
+      },
+      {
+        "word": "应",
+        "pinyin": "yīng",
+        "start": 42.86,
+        "end": 43.02
+      },
+      {
+        "word": "该",
+        "pinyin": "gāi",
+        "start": 43.02,
+        "end": 43.1
+      },
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "start": 43.1,
+        "end": 43.2
+      },
+      {
+        "word": "能",
+        "pinyin": "néng",
+        "start": 43.2,
+        "end": 43.34
+      },
+      {
+        "word": "抵",
+        "pinyin": "dǐ",
+        "start": 43.34,
+        "end": 43.44
+      },
+      {
+        "word": "达",
+        "pinyin": "dá",
+        "start": 43.44,
+        "end": 43.58
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 43.58,
+        "end": 43.72
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "start": 43.72,
+        "end": 43.88
+      },
+      {
+        "word": "区",
+        "pinyin": "qū",
+        "start": 43.88,
+        "end": 44.04
+      }
+    ]
+  },
+  {
+    "start": 44.66,
+    "end": 46.46,
+    "vietnamese": "Cậu làm sao đảm bảo tôi sẽ không gặp chuyện bất ngờ?",
+    "words": [
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 44.66,
+        "end": 44.98
+      },
+      {
+        "word": "怎么",
+        "pinyin": "zěn me",
+        "start": 44.98,
+        "end": 45.16
+      },
+      {
+        "word": "保",
+        "pinyin": "bǎo",
+        "start": 45.16,
+        "end": 45.34
+      },
+      {
+        "word": "证",
+        "pinyin": "zhèng",
+        "start": 45.34,
+        "end": 45.54
+      },
+      {
+        "word": "我不",
+        "pinyin": "wǒ bù",
+        "start": 45.54,
+        "end": 45.8
+      },
+      {
+        "word": "会",
+        "pinyin": "huì",
+        "start": 45.8,
+        "end": 45.98
+      },
+      {
+        "word": "出",
+        "pinyin": "chū",
+        "start": 45.98,
+        "end": 46.12
+      },
+      {
+        "word": "意",
+        "pinyin": "yì",
+        "start": 46.12,
+        "end": 46.24
+      },
+      {
+        "word": "外",
+        "pinyin": "wài",
+        "start": 46.24,
+        "end": 46.46
+      }
+    ]
+  },
+  {
+    "start": 47.14,
+    "end": 48.58,
+    "vietnamese": "Phải biết là tôi đã suýt nữa",
+    "words": [
+      {
+        "word": "要",
+        "pinyin": "yào",
+        "start": 47.14,
+        "end": 47.46
+      },
+      {
+        "word": "知道",
+        "pinyin": "zhī dào",
+        "start": 47.46,
+        "end": 47.68
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 47.68,
+        "end": 47.9
+      },
+      {
+        "word": "可是",
+        "pinyin": "kě shì",
+        "start": 47.9,
+        "end": 48.16
+      },
+      {
+        "word": "差",
+        "pinyin": "chà",
+        "start": 48.16,
+        "end": 48.34
+      },
+      {
+        "word": "一点",
+        "pinyin": "yì diǎn",
+        "start": 48.34,
+        "end": 48.58
+      }
+    ]
+  },
+  {
+    "start": 48.58,
+    "end": 50.46,
+    "vietnamese": "chính trong sự kiện này mà hỏng bét rồi",
+    "words": [
+      {
+        "word": "就",
+        "pinyin": "jiù",
+        "start": 48.58,
+        "end": 49.0
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "start": 49.0,
+        "end": 49.14
+      },
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 49.14,
+        "end": 49.24
+      },
+      {
+        "word": "一",
+        "pinyin": "yī",
+        "start": 49.24,
+        "end": 49.36
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 49.36,
+        "end": 49.54
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 49.54,
+        "end": 49.66
+      },
+      {
+        "word": "之",
+        "pinyin": "zhī",
+        "start": 49.66,
+        "end": 49.78
+      },
+      {
+        "word": "中",
+        "pinyin": "zhōng",
+        "start": 49.78,
+        "end": 49.92
+      },
+      {
+        "word": "翻",
+        "pinyin": "fān",
+        "start": 49.92,
+        "end": 50.08
+      },
+      {
+        "word": "车",
+        "pinyin": "chē",
+        "start": 50.08,
+        "end": 50.3
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 50.3,
+        "end": 50.46
+      }
+    ]
+  },
+  {
+    "start": 53.34,
+    "end": 54.72,
+    "vietnamese": "Nếu như cậu gặp chuyện mà chết đi,",
+    "words": [
+      {
+        "word": "如果你",
+        "pinyin": "rú guǒ nǐ",
+        "start": 53.34,
+        "end": 53.68
+      },
+      {
+        "word": "出",
+        "pinyin": "chū",
+        "start": 53.68,
+        "end": 53.92
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 53.92,
+        "end": 54.04
+      },
+      {
+        "word": "意",
+        "pinyin": "yì",
+        "start": 54.04,
+        "end": 54.14
+      },
+      {
+        "word": "外",
+        "pinyin": "wài",
+        "start": 54.14,
+        "end": 54.3
+      },
+      {
+        "word": "死",
+        "pinyin": "sǐ",
+        "start": 54.3,
+        "end": 54.5
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 54.5,
+        "end": 54.72
+      }
+    ]
+  },
+  {
+    "start": 55.3,
+    "end": 56.78,
+    "vietnamese": "thì coi như là tôi nhìn nhầm người thôi",
+    "words": [
+      {
+        "word": "就",
+        "pinyin": "jiù",
+        "start": 55.3,
+        "end": 55.64
+      },
+      {
+        "word": "只",
+        "pinyin": "zhǐ",
+        "start": 55.64,
+        "end": 55.78
+      },
+      {
+        "word": "当",
+        "pinyin": "dāng",
+        "start": 55.78,
+        "end": 55.9
+      },
+      {
+        "word": "是我",
+        "pinyin": "shì wǒ",
+        "start": 55.9,
+        "end": 56.1
+      },
+      {
+        "word": "看",
+        "pinyin": "kàn",
+        "start": 56.1,
+        "end": 56.24
+      },
+      {
+        "word": "走",
+        "pinyin": "zǒu",
+        "start": 56.24,
+        "end": 56.38
+      },
+      {
+        "word": "眼",
+        "pinyin": "yǎn",
+        "start": 56.38,
+        "end": 56.52
+      },
+      {
+        "word": "了吧",
+        "pinyin": "le ba",
+        "start": 56.52,
+        "end": 56.78
+      }
+    ]
+  },
+  {
+    "start": 66.86,
+    "end": 68.24,
+    "vietnamese": "Đại gia, bây giờ anh đang ở đâu",
+    "words": [
+      {
+        "word": "大",
+        "pinyin": "dà",
+        "start": 66.86,
+        "end": 67.2
+      },
+      {
+        "word": "佬",
+        "pinyin": "lǎo",
+        "start": 67.2,
+        "end": 67.36
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 67.36,
+        "end": 67.5
+      },
+      {
+        "word": "现在",
+        "pinyin": "xiàn zài",
+        "start": 67.5,
+        "end": 67.74
+      },
+      {
+        "word": "在",
+        "pinyin": "zài",
+        "start": 67.74,
+        "end": 67.9
+      },
+      {
+        "word": "哪",
+        "pinyin": "nǎ",
+        "start": 67.9,
+        "end": 68.06
+      },
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "start": 68.06,
+        "end": 68.24
+      }
+    ]
+  },
+  {
+    "start": 68.24,
+    "end": 69.08,
+    "vietnamese": "Tôi đến đón anh",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 68.24,
+        "end": 68.52
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 68.52,
+        "end": 68.68
+      },
+      {
+        "word": "接",
+        "pinyin": "jiē",
+        "start": 68.68,
+        "end": 68.82
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 68.82,
+        "end": 69.08
+      }
+    ]
+  },
+  {
+    "start": 69.08,
+    "end": 70.48,
+    "vietnamese": "Trung tâm thương mại Lạc Thành",
+    "words": [
+      {
+        "word": "落",
+        "pinyin": "luò",
+        "start": 69.08,
+        "end": 69.56
+      },
+      {
+        "word": "成",
+        "pinyin": "chéng",
+        "start": 69.56,
+        "end": 69.76
+      },
+      {
+        "word": "百",
+        "pinyin": "bǎi",
+        "start": 69.76,
+        "end": 69.94
+      },
+      {
+        "word": "货",
+        "pinyin": "huò",
+        "start": 69.94,
+        "end": 70.08
+      },
+      {
+        "word": "商",
+        "pinyin": "shāng",
+        "start": 70.08,
+        "end": 70.24
+      },
+      {
+        "word": "场",
+        "pinyin": "chǎng",
+        "start": 70.24,
+        "end": 70.48
+      }
+    ]
+  },
+  {
+    "start": 83.82,
+    "end": 84.56,
+    "vietnamese": "Làng bóng ma",
+    "words": [
+      {
+        "word": "皮",
+        "pinyin": "pí",
+        "start": 83.82,
+        "end": 84.18
+      },
+      {
+        "word": "影",
+        "pinyin": "yǐng",
+        "start": 84.18,
+        "end": 84.34
+      },
+      {
+        "word": "村",
+        "pinyin": "cūn",
+        "start": 84.34,
+        "end": 84.56
+      }
+    ]
+  },
+  {
+    "start": 85.06,
+    "end": 87.44,
+    "vietnamese": "Đây chính là sự kiện lời nguyền tối thượng tiếp theo của tôi sao?",
+    "words": [
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 85.06,
+        "end": 85.42
+      },
+      {
+        "word": "就是",
+        "pinyin": "jiù shì",
+        "start": 85.42,
+        "end": 85.64
+      },
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 85.64,
+        "end": 85.8
+      },
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "start": 85.8,
+        "end": 85.96
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 85.96,
+        "end": 86.16
+      },
+      {
+        "word": "终",
+        "pinyin": "zhōng",
+        "start": 86.16,
+        "end": 86.34
+      },
+      {
+        "word": "极",
+        "pinyin": "jí",
+        "start": 86.34,
+        "end": 86.54
+      },
+      {
+        "word": "诅",
+        "pinyin": "zǔ",
+        "start": 86.54,
+        "end": 86.66
+      },
+      {
+        "word": "咒",
+        "pinyin": "zhòu",
+        "start": 86.66,
+        "end": 86.84
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 86.84,
+        "end": 87.02
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 87.02,
+        "end": 87.18
+      },
+      {
+        "word": "吗",
+        "pinyin": "ma",
+        "start": 87.18,
+        "end": 87.44
+      }
+    ]
+  },
+  {
+    "start": 90.78,
+    "end": 91.62,
+    "vietnamese": "Làng bóng ma",
+    "words": [
+      {
+        "word": "皮",
+        "pinyin": "pí",
+        "start": 90.78,
+        "end": 91.14
+      },
+      {
+        "word": "影",
+        "pinyin": "yǐng",
+        "start": 91.14,
+        "end": 91.32
+      },
+      {
+        "word": "村",
+        "pinyin": "cūn",
+        "start": 91.32,
+        "end": 91.62
+      }
+    ]
+  },
+  {
+    "start": 92.02,
+    "end": 93.14,
+    "vietnamese": "Một tuần sau",
+    "words": [
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 92.02,
+        "end": 92.38
+      },
+      {
+        "word": "星",
+        "pinyin": "xīng",
+        "start": 92.38,
+        "end": 92.6
+      },
+      {
+        "word": "期",
+        "pinyin": "qī",
+        "start": 92.6,
+        "end": 92.76
+      },
+      {
+        "word": "之",
+        "pinyin": "zhī",
+        "start": 92.76,
+        "end": 92.94
+      },
+      {
+        "word": "后",
+        "pinyin": "hòu",
+        "start": 92.94,
+        "end": 93.14
+      }
+    ]
+  },
+  {
+    "start": 94.1,
+    "end": 94.46,
+    "vietnamese": "Kỳ lạ thật",
+    "words": [
+      {
+        "word": "奇怪",
+        "pinyin": "qí guài",
+        "start": 94.1,
+        "end": 94.46
+      }
+    ]
+  },
+  {
+    "start": 94.98,
+    "end": 97.64,
+    "vietnamese": "Sự kiện của ba chúng tôi đều là sự kiện lời nguyền tối thượng",
+    "words": [
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 94.98,
+        "end": 95.34
+      },
+      {
+        "word": "三",
+        "pinyin": "sān",
+        "start": 95.34,
+        "end": 95.56
+      },
+      {
+        "word": "人",
+        "pinyin": "rén",
+        "start": 95.56,
+        "end": 95.72
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 95.72,
+        "end": 95.82
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 95.82,
+        "end": 96.0
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 96.0,
+        "end": 96.12
+      },
+      {
+        "word": "同",
+        "pinyin": "tóng",
+        "start": 96.12,
+        "end": 96.32
+      },
+      {
+        "word": "样",
+        "pinyin": "yàng",
+        "start": 96.32,
+        "end": 96.48
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 96.48,
+        "end": 96.62
+      },
+      {
+        "word": "终",
+        "pinyin": "zhōng",
+        "start": 96.62,
+        "end": 96.78
+      },
+      {
+        "word": "极",
+        "pinyin": "jí",
+        "start": 96.78,
+        "end": 96.94
+      },
+      {
+        "word": "诅",
+        "pinyin": "zǔ",
+        "start": 96.94,
+        "end": 97.08
+      },
+      {
+        "word": "咒",
+        "pinyin": "zhòu",
+        "start": 97.08,
+        "end": 97.24
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 97.24,
+        "end": 97.42
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 97.42,
+        "end": 97.64
+      }
+    ]
+  },
+  {
+    "start": 98.08,
+    "end": 99.7,
+    "vietnamese": "Nhưng bạn thì một tuần sau",
+    "words": [
+      {
+        "word": "但是",
+        "pinyin": "dàn shì",
+        "start": 98.08,
+        "end": 98.44
+      },
+      {
+        "word": "你是",
+        "pinyin": "nǐ shì",
+        "start": 98.44,
+        "end": 98.74
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 98.74,
+        "end": 98.98
+      },
+      {
+        "word": "星",
+        "pinyin": "xīng",
+        "start": 98.98,
+        "end": 99.2
+      },
+      {
+        "word": "期",
+        "pinyin": "qī",
+        "start": 99.2,
+        "end": 99.32
+      },
+      {
+        "word": "之",
+        "pinyin": "zhī",
+        "start": 99.32,
+        "end": 99.5
+      },
+      {
+        "word": "后",
+        "pinyin": "hòu",
+        "start": 99.5,
+        "end": 99.7
+      }
+    ]
+  },
+  {
+    "start": 99.7,
+    "end": 100.78,
+    "vietnamese": "Còn tôi và Lão Cao",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 99.7,
+        "end": 100.24
+      },
+      {
+        "word": "和",
+        "pinyin": "hé",
+        "start": 100.24,
+        "end": 100.38
+      },
+      {
+        "word": "老",
+        "pinyin": "lǎo",
+        "start": 100.38,
+        "end": 100.54
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 100.54,
+        "end": 100.78
+      }
+    ]
+  },
+  {
+    "start": 100.78,
+    "end": 102.0,
+    "vietnamese": "lại là mười lăm ngày sau",
+    "words": [
+      {
+        "word": "却",
+        "pinyin": "què",
+        "start": 100.78,
+        "end": 101.18
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 101.18,
+        "end": 101.3
+      },
+      {
+        "word": "十",
+        "pinyin": "shí",
+        "start": 101.3,
+        "end": 101.46
+      },
+      {
+        "word": "五",
+        "pinyin": "wǔ",
+        "start": 101.46,
+        "end": 101.56
+      },
+      {
+        "word": "天",
+        "pinyin": "tiān",
+        "start": 101.56,
+        "end": 101.74
+      },
+      {
+        "word": "后",
+        "pinyin": "hòu",
+        "start": 101.74,
+        "end": 102.0
+      }
+    ]
+  },
+  {
+    "start": 102.54,
+    "end": 103.52,
+    "vietnamese": "Sự kiện tiếp theo",
+    "words": [
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "start": 102.54,
+        "end": 102.9
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 102.9,
+        "end": 103.14
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 103.14,
+        "end": 103.34
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 103.34,
+        "end": 103.52
+      }
+    ]
+  },
+  {
+    "start": 103.52,
+    "end": 105.08,
+    "vietnamese": "Tôi và Lão Cao là một đôi.",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 103.52,
+        "end": 104.0
+      },
+      {
+        "word": "和",
+        "pinyin": "hé",
+        "start": 104.0,
+        "end": 104.12
+      },
+      {
+        "word": "老",
+        "pinyin": "lǎo",
+        "start": 104.12,
+        "end": 104.26
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 104.26,
+        "end": 104.42
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 104.42,
+        "end": 104.58
+      },
+      {
+        "word": "一起",
+        "pinyin": "yì qǐ",
+        "start": 104.58,
+        "end": 104.82
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 104.82,
+        "end": 105.08
+      }
+    ]
+  },
+  {
+    "start": 105.88,
+    "end": 107.86,
+    "vietnamese": "Lần này không thể cùng đại ca rồi",
+    "words": [
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 105.88,
+        "end": 106.24
+      },
+      {
+        "word": "一次",
+        "pinyin": "yī cì",
+        "start": 106.24,
+        "end": 106.5
+      },
+      {
+        "word": "不能",
+        "pinyin": "bù néng",
+        "start": 106.5,
+        "end": 106.74
+      },
+      {
+        "word": "和",
+        "pinyin": "hé",
+        "start": 106.74,
+        "end": 106.9
+      },
+      {
+        "word": "大",
+        "pinyin": "dà",
+        "start": 106.9,
+        "end": 107.08
+      },
+      {
+        "word": "佬",
+        "pinyin": "lǎo",
+        "start": 107.08,
+        "end": 107.22
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 107.22,
+        "end": 107.38
+      },
+      {
+        "word": "一起",
+        "pinyin": "yì qǐ",
+        "start": 107.38,
+        "end": 107.64
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 107.64,
+        "end": 107.86
+      }
+    ]
+  },
+  {
+    "start": 109.48,
+    "end": 111.62,
+    "vietnamese": "Chỉ những hành khách đến được trạm luân hồi ở khu vực cao cấp",
+    "words": [
+      {
+        "word": "只有",
+        "pinyin": "zhǐ yǒu",
+        "start": 109.48,
+        "end": 109.84
+      },
+      {
+        "word": "抵",
+        "pinyin": "dǐ",
+        "start": 109.84,
+        "end": 110.0
+      },
+      {
+        "word": "达",
+        "pinyin": "dá",
+        "start": 110.0,
+        "end": 110.14
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 110.14,
+        "end": 110.3
+      },
+      {
+        "word": "级",
+        "pinyin": "jí",
+        "start": 110.3,
+        "end": 110.44
+      },
+      {
+        "word": "区",
+        "pinyin": "qū",
+        "start": 110.44,
+        "end": 110.58
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 110.58,
+        "end": 110.7
+      },
+      {
+        "word": "轮",
+        "pinyin": "lún",
+        "start": 110.7,
+        "end": 110.86
+      },
+      {
+        "word": "回",
+        "pinyin": "huí",
+        "start": 110.86,
+        "end": 111.02
+      },
+      {
+        "word": "站",
+        "pinyin": "zhàn",
+        "start": 111.02,
+        "end": 111.18
+      },
+      {
+        "word": "乘",
+        "pinyin": "chéng",
+        "start": 111.18,
+        "end": 111.4
+      },
+      {
+        "word": "客",
+        "pinyin": "kè",
+        "start": 111.4,
+        "end": 111.62
+      }
+    ]
+  },
+  {
+    "start": 111.62,
+    "end": 112.56,
+    "vietnamese": "Chỉ mới được mua vé bổ sung",
+    "words": [
+      {
+        "word": "才",
+        "pinyin": "cái",
+        "start": 111.62,
+        "end": 112.04
+      },
+      {
+        "word": "有",
+        "pinyin": "yǒu",
+        "start": 112.04,
+        "end": 112.18
+      },
+      {
+        "word": "补",
+        "pinyin": "bǔ",
+        "start": 112.18,
+        "end": 112.32
+      },
+      {
+        "word": "票",
+        "pinyin": "piào",
+        "start": 112.32,
+        "end": 112.56
+      }
+    ]
+  },
+  {
+    "start": 112.56,
+    "end": 114.32,
+    "vietnamese": "Điều kiện để can thiệp vào sự việc của người khác",
+    "words": [
+      {
+        "word": "介",
+        "pinyin": "jiè",
+        "start": 112.56,
+        "end": 113.12
+      },
+      {
+        "word": "入",
+        "pinyin": "rù",
+        "start": 113.12,
+        "end": 113.28
+      },
+      {
+        "word": "他",
+        "pinyin": "tā",
+        "start": 113.28,
+        "end": 113.4
+      },
+      {
+        "word": "人",
+        "pinyin": "rén",
+        "start": 113.4,
+        "end": 113.56
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 113.56,
+        "end": 113.72
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 113.72,
+        "end": 113.84
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 113.84,
+        "end": 113.96
+      },
+      {
+        "word": "资",
+        "pinyin": "zī",
+        "start": 113.96,
+        "end": 114.12
+      },
+      {
+        "word": "格",
+        "pinyin": "gé",
+        "start": 114.12,
+        "end": 114.32
+      }
+    ]
+  },
+  {
+    "start": 114.32,
+    "end": 116.04,
+    "vietnamese": "Nói cách khác, sự kiện tiếp theo",
+    "words": [
+      {
+        "word": "也",
+        "pinyin": "yě",
+        "start": 114.32,
+        "end": 114.9
+      },
+      {
+        "word": "就是",
+        "pinyin": "jiù shì",
+        "start": 114.9,
+        "end": 115.14
+      },
+      {
+        "word": "说",
+        "pinyin": "shuō",
+        "start": 115.14,
+        "end": 115.3
+      },
+      {
+        "word": "下",
+        "pinyin": "xià",
+        "start": 115.3,
+        "end": 115.46
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 115.46,
+        "end": 115.66
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 115.66,
+        "end": 115.86
+      },
+      {
+        "word": "件",
+        "pinyin": "jiàn",
+        "start": 115.86,
+        "end": 116.04
+      }
+    ]
+  },
+  {
+    "start": 116.04,
+    "end": 117.9,
+    "vietnamese": "Tôi và Lão Cao chỉ còn biết nương tựa vào nhau",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 116.04,
+        "end": 116.46
+      },
+      {
+        "word": "和",
+        "pinyin": "hé",
+        "start": 116.46,
+        "end": 116.6
+      },
+      {
+        "word": "老",
+        "pinyin": "lǎo",
+        "start": 116.6,
+        "end": 116.74
+      },
+      {
+        "word": "高",
+        "pinyin": "gāo",
+        "start": 116.74,
+        "end": 116.88
+      },
+      {
+        "word": "只",
+        "pinyin": "zhǐ",
+        "start": 116.88,
+        "end": 117.04
+      },
+      {
+        "word": "能",
+        "pinyin": "néng",
+        "start": 117.04,
+        "end": 117.16
+      },
+      {
+        "word": "互",
+        "pinyin": "hù",
+        "start": 117.16,
+        "end": 117.3
+      },
+      {
+        "word": "相",
+        "pinyin": "xiāng",
+        "start": 117.3,
+        "end": 117.48
+      },
+      {
+        "word": "扶",
+        "pinyin": "fú",
+        "start": 117.48,
+        "end": 117.66
+      },
+      {
+        "word": "持",
+        "pinyin": "chí",
+        "start": 117.66,
+        "end": 117.9
+      }
+    ]
+  },
+  {
+    "start": 117.9,
+    "end": 119.44,
+    "vietnamese": "Không thể dựa dẫm vào bạn nữa",
+    "words": [
+      {
+        "word": "不能",
+        "pinyin": "bù néng",
+        "start": 117.9,
+        "end": 118.58
+      },
+      {
+        "word": "再",
+        "pinyin": "zài",
+        "start": 118.58,
+        "end": 118.8
+      },
+      {
+        "word": "依",
+        "pinyin": "yī",
+        "start": 118.8,
+        "end": 118.94
+      },
+      {
+        "word": "靠",
+        "pinyin": "kào",
+        "start": 118.94,
+        "end": 119.1
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 119.1,
+        "end": 119.28
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 119.28,
+        "end": 119.44
+      }
+    ]
+  },
+  {
+    "start": 119.44,
+    "end": 120,
+    "vietnamese": "Và bạn cũng sẽ một mình đối đầu sau bảy ngày nữa.",
+    "words": [
+      {
+        "word": "而",
+        "pinyin": "ér",
+        "start": 119.44,
+        "end": 119.92
+      },
+      {
+        "word": "你",
+        "pinyin": "nǐ",
+        "start": 119.92,
+        "end": 120
+      }
+    ]
+  }
+]

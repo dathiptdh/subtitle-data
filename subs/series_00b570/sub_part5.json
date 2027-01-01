@@ -1,0 +1,541 @@
+[
+  {
+    "start": 0,
+    "end": 1.16,
+    "vietnamese": "chúng ta sẽ không trụ nổi hai ngày",
+    "words": [
+      {
+        "word": "我们",
+        "pinyin": "wǒ men",
+        "start": 0,
+        "end": 0.42
+      },
+      {
+        "word": "撑",
+        "pinyin": "chēng",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "word": "不了",
+        "pinyin": "bù liǎo",
+        "start": 0.56,
+        "end": 0.78
+      },
+      {
+        "word": "两",
+        "pinyin": "liǎng",
+        "start": 0.78,
+        "end": 0.92
+      },
+      {
+        "word": "天",
+        "pinyin": "tiān",
+        "start": 0.92,
+        "end": 1.16
+      }
+    ]
+  },
+  {
+    "start": 4.56,
+    "end": 5.36,
+    "vietnamese": "Hoàn thành rồi",
+    "words": [
+      {
+        "word": "完成",
+        "pinyin": "wán chéng",
+        "start": 4.56,
+        "end": 5.0
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 5.0,
+        "end": 5.36
+      }
+    ]
+  },
+  {
+    "start": 13.3,
+    "end": 13.74,
+    "vietnamese": "Nhanh lên",
+    "words": [
+      {
+        "word": "快",
+        "pinyin": "kuài",
+        "start": 13.3,
+        "end": 13.74
+      }
+    ]
+  },
+  {
+    "start": 13.74,
+    "end": 15.12,
+    "vietnamese": "Trở về phòng của mình",
+    "words": [
+      {
+        "word": "回",
+        "pinyin": "huí",
+        "start": 13.74,
+        "end": 14.44
+      },
+      {
+        "word": "各",
+        "pinyin": "gè",
+        "start": 14.44,
+        "end": 14.6
+      },
+      {
+        "word": "自",
+        "pinyin": "zì",
+        "start": 14.6,
+        "end": 14.74
+      },
+      {
+        "word": "房",
+        "pinyin": "fáng",
+        "start": 14.74,
+        "end": 14.86
+      },
+      {
+        "word": "间",
+        "pinyin": "jiān",
+        "start": 14.86,
+        "end": 15.12
+      }
+    ]
+  },
+  {
+    "start": 15.12,
+    "end": 16.1,
+    "vietnamese": "Đừng chậm trễ",
+    "words": [
+      {
+        "word": "别",
+        "pinyin": "bié",
+        "start": 15.12,
+        "end": 15.74
+      },
+      {
+        "word": "耽",
+        "pinyin": "dān",
+        "start": 15.74,
+        "end": 15.92
+      },
+      {
+        "word": "误",
+        "pinyin": "wù",
+        "start": 15.92,
+        "end": 16.1
+      }
+    ]
+  },
+  {
+    "start": 45.36,
+    "end": 46.34,
+    "vietnamese": "Đừng sợ",
+    "words": [
+      {
+        "word": "别",
+        "pinyin": "bié",
+        "start": 45.36,
+        "end": 45.88
+      },
+      {
+        "word": "害",
+        "pinyin": "hài",
+        "start": 45.88,
+        "end": 46.06
+      },
+      {
+        "word": "怕",
+        "pinyin": "pà",
+        "start": 46.06,
+        "end": 46.34
+      }
+    ]
+  },
+  {
+    "start": 46.34,
+    "end": 48.54,
+    "vietnamese": "Hãy tin vào khoa học, không có ma quỷ",
+    "words": [
+      {
+        "word": "要",
+        "pinyin": "yào",
+        "start": 46.34,
+        "end": 47.02
+      },
+      {
+        "word": "相信",
+        "pinyin": "xiāng xìn",
+        "start": 47.02,
+        "end": 47.38
+      },
+      {
+        "word": "科",
+        "pinyin": "kē",
+        "start": 47.38,
+        "end": 47.58
+      },
+      {
+        "word": "学",
+        "pinyin": "xué",
+        "start": 47.58,
+        "end": 47.84
+      },
+      {
+        "word": "没有",
+        "pinyin": "méi yǒu",
+        "start": 47.84,
+        "end": 48.26
+      },
+      {
+        "word": "鬼",
+        "pinyin": "guǐ",
+        "start": 48.26,
+        "end": 48.54
+      }
+    ]
+  },
+  {
+    "start": 53.84,
+    "end": 55.16,
+    "vietnamese": "Có thứ gì đó đang cản trở",
+    "words": [
+      {
+        "word": "什么",
+        "pinyin": "shén me",
+        "start": 53.84,
+        "end": 54.36
+      },
+      {
+        "word": "东",
+        "pinyin": "dōng",
+        "start": 54.36,
+        "end": 54.5
+      },
+      {
+        "word": "西",
+        "pinyin": "xī",
+        "start": 54.5,
+        "end": 54.64
+      },
+      {
+        "word": "挡",
+        "pinyin": "dǎng",
+        "start": 54.64,
+        "end": 54.78
+      },
+      {
+        "word": "住",
+        "pinyin": "zhù",
+        "start": 54.78,
+        "end": 55.0
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 55.0,
+        "end": 55.16
+      }
+    ]
+  },
+  {
+    "start": 68.48,
+    "end": 69.52,
+    "vietnamese": "Đã ngủ một tiếng rồi",
+    "words": [
+      {
+        "word": "睡",
+        "pinyin": "shuì",
+        "start": 68.48,
+        "end": 68.78
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 68.78,
+        "end": 68.92
+      },
+      {
+        "word": "一个",
+        "pinyin": "yí gè",
+        "start": 68.92,
+        "end": 69.08
+      },
+      {
+        "word": "小",
+        "pinyin": "xiǎo",
+        "start": 69.08,
+        "end": 69.26
+      },
+      {
+        "word": "时",
+        "pinyin": "shí",
+        "start": 69.26,
+        "end": 69.52
+      }
+    ]
+  },
+  {
+    "start": 69.9,
+    "end": 71.42,
+    "vietnamese": "Vị trí bị lệch này đến từ đâu",
+    "words": [
+      {
+        "word": "这",
+        "pinyin": "zhè",
+        "start": 69.9,
+        "end": 70.2
+      },
+      {
+        "word": "交",
+        "pinyin": "jiāo",
+        "start": 70.2,
+        "end": 70.34
+      },
+      {
+        "word": "错",
+        "pinyin": "cuò",
+        "start": 70.34,
+        "end": 70.5
+      },
+      {
+        "word": "位",
+        "pinyin": "wèi",
+        "start": 70.5,
+        "end": 70.64
+      },
+      {
+        "word": "是",
+        "pinyin": "shì",
+        "start": 70.64,
+        "end": 70.78
+      },
+      {
+        "word": "哪",
+        "pinyin": "nǎ",
+        "start": 70.78,
+        "end": 70.9
+      },
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "start": 70.9,
+        "end": 71.04
+      },
+      {
+        "word": "来",
+        "pinyin": "lái",
+        "start": 71.04,
+        "end": 71.18
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 71.18,
+        "end": 71.42
+      }
+    ]
+  },
+  {
+    "start": 100.0,
+    "end": 101.4,
+    "vietnamese": "Chuyện gì đang xảy ra vậy",
+    "words": [
+      {
+        "word": "怎么",
+        "pinyin": "zěn me",
+        "start": 100.0,
+        "end": 101.4
+      },
+      {
+        "word": "回",
+        "pinyin": "huí",
+        "start": 101.4,
+        "end": 101.4
+      },
+      {
+        "word": "事",
+        "pinyin": "shì",
+        "start": 101.4,
+        "end": 101.4
+      }
+    ]
+  },
+  {
+    "start": 101.4,
+    "end": 101.8,
+    "vietnamese": "Phá cửa",
+    "words": [
+      {
+        "word": "破",
+        "pinyin": "pò",
+        "start": 101.4,
+        "end": 101.54
+      },
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "start": 101.54,
+        "end": 101.8
+      }
+    ]
+  },
+  {
+    "start": 102.58,
+    "end": 103.36,
+    "vietnamese": "Phá cửa",
+    "words": [
+      {
+        "word": "破",
+        "pinyin": "pò",
+        "start": 102.58,
+        "end": 103.02
+      },
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "start": 103.02,
+        "end": 103.36
+      }
+    ]
+  },
+  {
+    "start": 107.74,
+    "end": 108.86,
+    "vietnamese": "Anh ấy đi đâu rồi",
+    "words": [
+      {
+        "word": "他",
+        "pinyin": "tā",
+        "start": 107.74,
+        "end": 108.18
+      },
+      {
+        "word": "去了",
+        "pinyin": "qù le",
+        "start": 108.18,
+        "end": 108.46
+      },
+      {
+        "word": "哪",
+        "pinyin": "nǎ",
+        "start": 108.46,
+        "end": 108.68
+      },
+      {
+        "word": "里",
+        "pinyin": "lǐ",
+        "start": 108.68,
+        "end": 108.86
+      }
+    ]
+  },
+  {
+    "start": 108.86,
+    "end": 110.82,
+    "vietnamese": "Cửa và cửa sổ đều đã khóa trái",
+    "words": [
+      {
+        "word": "门",
+        "pinyin": "mén",
+        "start": 108.86,
+        "end": 109.34
+      },
+      {
+        "word": "窗",
+        "pinyin": "chuāng",
+        "start": 109.34,
+        "end": 109.56
+      },
+      {
+        "word": "都是",
+        "pinyin": "dōu shì",
+        "start": 109.56,
+        "end": 109.84
+      },
+      {
+        "word": "反",
+        "pinyin": "fǎn",
+        "start": 109.84,
+        "end": 110.02
+      },
+      {
+        "word": "锁",
+        "pinyin": "suǒ",
+        "start": 110.02,
+        "end": 110.22
+      },
+      {
+        "word": "着",
+        "pinyin": "zhe",
+        "start": 110.22,
+        "end": 110.4
+      },
+      {
+        "word": "的",
+        "pinyin": "de",
+        "start": 110.4,
+        "end": 110.82
+      }
+    ]
+  },
+  {
+    "start": 115.92,
+    "end": 116.36,
+    "vietnamese": "Mọi người",
+    "words": [
+      {
+        "word": "各位",
+        "pinyin": "gè wèi",
+        "start": 115.92,
+        "end": 116.36
+      }
+    ]
+  },
+  {
+    "start": 116.98,
+    "end": 118.12,
+    "vietnamese": "Tôi đã tìm thấy La Miêu rồi",
+    "words": [
+      {
+        "word": "我",
+        "pinyin": "wǒ",
+        "start": 116.98,
+        "end": 117.42
+      },
+      {
+        "word": "找",
+        "pinyin": "zhǎo",
+        "start": 117.42,
+        "end": 117.56
+      },
+      {
+        "word": "到",
+        "pinyin": "dào",
+        "start": 117.56,
+        "end": 117.68
+      },
+      {
+        "word": "罗",
+        "pinyin": "luó",
+        "start": 117.68,
+        "end": 117.82
+      },
+      {
+        "word": "苗",
+        "pinyin": "miáo",
+        "start": 117.82,
+        "end": 117.96
+      },
+      {
+        "word": "了",
+        "pinyin": "le",
+        "start": 117.96,
+        "end": 118.12
+      }
+    ]
+  }
+]
